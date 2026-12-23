@@ -1,43 +1,135 @@
 {
   "type": "FeatureCollection",
-  "scraped_at": "2026-12-23T14:45:35Z",
+  "scraped_at": "2026-12-23T20:33:05Z",
   "features": [
     {
       "type": "Feature",
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -117.97443752854058,
-          34.147323358240946
+          -118.17164472149088,
+          34.056459091032274
         ]
       },
       "properties": {
-        "OBJECTID": 1,
+        "OBJECTID": 5,
         "CountyName": "LOS ANGELES",
-        "CityName": "BRADBURY",
-        "NoOfAffectedCust_Inci": 37,
-        "ZipcodeName": "91010",
-        "DistrictNo": "27",
-        "IncidentType": "QI",
-        "IncidentId": 137155306,
+        "CityName": "EAST LOS ANGELES",
+        "NoOfAffectedCust_Inci": 3,
+        "ZipcodeName": "90063",
+        "DistrictNo": "22",
+        "IncidentType": "PO",
+        "IncidentId": 137110281,
         "SectorNo": "MESA",
-        "JobStatus": "F",
-        "OanNo": 800603462,
-        "OutageStartDateTime": 1797989103000,
-        "LastChngDateTime": "12/23/2026 05:16:37 AM",
-        "ERT": "Most up by 12/23/2026 09:30:00 AM",
-        "MemoCauseCd": 16,
-        "MemoCauseCdDesc": "Equipment Problems",
-        "CrewStatusCd": 11,
-        "CrewStatusCdDesc": "We have identified the problem and are working to restore your service.",
-        "ResultCd": 0,
-        "ResultCdDesc": "Not Available",
-        "ERTCd": 5,
+        "JobStatus": "W",
+        "OanNo": 800601810,
+        "OutageStartDateTime": 1798012800000,
+        "LastChngDateTime": "12/23/2026 10:55:30 AM",
+        "ERT": "12/23/2026 03:00:00 PM",
+        "MemoCauseCd": 7,
+        "MemoCauseCdDesc": "Upgrading Equipment",
+        "CrewStatusCd": 4,
+        "CrewStatusCdDesc": "Work is in progress.",
+        "ResultCd": 1,
+        "ResultCdDesc": "Enhancing Reliability",
+        "ERTCd": 6,
         "created_user": null,
         "created_date": null,
         "last_edited_user": null,
         "last_edited_date": null,
-        "ERT_LOC": "Most up by 12/23/2026 09:30:00 AM",
+        "ERT_LOC": "Most up by ",
+        "RO_Group_Numbers": null,
+        "Future_RO_Groups": null,
+        "Flag": 1,
+        "Circuit_Number": null,
+        "Status": "ACTIVE",
+        "OutageType": null,
+        "ProblemCode": "18",
+        "feed": "active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.125104150176,
+          34.198282002229909
+        ]
+      },
+      "properties": {
+        "OBJECTID": 7,
+        "CountyName": "LOS ANGELES",
+        "CityName": "ALTADENA",
+        "NoOfAffectedCust_Inci": 4,
+        "ZipcodeName": "91001",
+        "DistrictNo": "27",
+        "IncidentType": "PO",
+        "IncidentId": 137110331,
+        "SectorNo": "MESA",
+        "JobStatus": "W",
+        "OanNo": 800601886,
+        "OutageStartDateTime": 1798021800000,
+        "LastChngDateTime": "12/23/2026 11:37:31 AM",
+        "ERT": "12/23/2026 12:30:00 PM",
+        "MemoCauseCd": 7,
+        "MemoCauseCdDesc": "Upgrading Equipment",
+        "CrewStatusCd": 4,
+        "CrewStatusCdDesc": "Work is in progress.",
+        "ResultCd": 1,
+        "ResultCdDesc": "Enhancing Reliability",
+        "ERTCd": 6,
+        "created_user": null,
+        "created_date": null,
+        "last_edited_user": null,
+        "last_edited_date": null,
+        "ERT_LOC": "Most up by ",
+        "RO_Group_Numbers": null,
+        "Future_RO_Groups": null,
+        "Flag": 1,
+        "Circuit_Number": null,
+        "Status": "ACTIVE",
+        "OutageType": null,
+        "ProblemCode": "18",
+        "feed": "active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.53892211117933,
+          34.373336869029743
+        ]
+      },
+      "properties": {
+        "OBJECTID": 10,
+        "CountyName": "LOS ANGELES",
+        "CityName": "SANTA CLARITA",
+        "NoOfAffectedCust_Inci": 7,
+        "ZipcodeName": "91321",
+        "DistrictNo": "59",
+        "IncidentType": "QI",
+        "IncidentId": 137156460,
+        "SectorNo": "SAUGUS",
+        "JobStatus": "W",
+        "OanNo": 800603470,
+        "OutageStartDateTime": 1798020324000,
+        "LastChngDateTime": "12/23/2026 12:11:58 PM",
+        "ERT": "12/23/2026 05:00:00 PM",
+        "MemoCauseCd": 16,
+        "MemoCauseCdDesc": "Equipment Problems",
+        "CrewStatusCd": 4,
+        "CrewStatusCdDesc": "Work is in progress.",
+        "ResultCd": 0,
+        "ResultCdDesc": "Not Available",
+        "ERTCd": 6,
+        "created_user": null,
+        "created_date": null,
+        "last_edited_user": null,
+        "last_edited_date": null,
+        "ERT_LOC": "Most up by ",
         "RO_Group_Numbers": null,
         "Future_RO_Groups": null,
         "Flag": 1,
@@ -53,12 +145,288 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -118.4182384851201,
+          34.433178455173611
+        ]
+      },
+      "properties": {
+        "OBJECTID": 14,
+        "CountyName": "LOS ANGELES",
+        "CityName": "SANTA CLARITA",
+        "NoOfAffectedCust_Inci": 0,
+        "ZipcodeName": "91387",
+        "DistrictNo": "59",
+        "IncidentType": "PO",
+        "IncidentId": 137083633,
+        "SectorNo": "SAUGUS",
+        "JobStatus": "W",
+        "OanNo": 800600453,
+        "OutageStartDateTime": 1798016400000,
+        "LastChngDateTime": "12/23/2026 09:24:53 AM",
+        "ERT": "12/23/2026 03:00:00 PM",
+        "MemoCauseCd": 7,
+        "MemoCauseCdDesc": "Upgrading Equipment",
+        "CrewStatusCd": 4,
+        "CrewStatusCdDesc": "Work is in progress.",
+        "ResultCd": 1,
+        "ResultCdDesc": "Enhancing Reliability",
+        "ERTCd": 6,
+        "created_user": null,
+        "created_date": null,
+        "last_edited_user": null,
+        "last_edited_date": null,
+        "ERT_LOC": "Most up by ",
+        "RO_Group_Numbers": null,
+        "Future_RO_Groups": null,
+        "Flag": 1,
+        "Circuit_Number": null,
+        "Status": "ACTIVE",
+        "OutageType": null,
+        "ProblemCode": "06",
+        "feed": "active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -119.25217892572448,
+          34.455523572861722
+        ]
+      },
+      "properties": {
+        "OBJECTID": 16,
+        "CountyName": "VENTURA",
+        "CityName": "OJAI",
+        "NoOfAffectedCust_Inci": 99,
+        "ZipcodeName": "93023",
+        "DistrictNo": "39",
+        "IncidentType": "PO",
+        "IncidentId": 137093996,
+        "SectorNo": "SANTA CLARA",
+        "JobStatus": "W",
+        "OanNo": 800600899,
+        "OutageStartDateTime": 1798018200000,
+        "LastChngDateTime": "12/23/2026 11:11:18 AM",
+        "ERT": "12/23/2026 05:30:00 PM",
+        "MemoCauseCd": 7,
+        "MemoCauseCdDesc": "Upgrading Equipment",
+        "CrewStatusCd": 4,
+        "CrewStatusCdDesc": "Work is in progress.",
+        "ResultCd": 1,
+        "ResultCdDesc": "Enhancing Reliability",
+        "ERTCd": 6,
+        "created_user": null,
+        "created_date": null,
+        "last_edited_user": null,
+        "last_edited_date": null,
+        "ERT_LOC": "Most up by ",
+        "RO_Group_Numbers": null,
+        "Future_RO_Groups": null,
+        "Flag": 1,
+        "Circuit_Number": null,
+        "Status": "ACTIVE",
+        "OutageType": null,
+        "ProblemCode": "06",
+        "feed": "active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.18345917186815,
+          33.949640862436361
+        ]
+      },
+      "properties": {
+        "OBJECTID": 22,
+        "CountyName": "LOS ANGELES",
+        "CityName": "SOUTH GATE",
+        "NoOfAffectedCust_Inci": 35,
+        "ZipcodeName": "90280",
+        "DistrictNo": "32",
+        "IncidentType": "PO",
+        "IncidentId": 137093879,
+        "SectorNo": "LIGHTHIPE",
+        "JobStatus": "W",
+        "OanNo": 800600999,
+        "OutageStartDateTime": 1798012800000,
+        "LastChngDateTime": "12/23/2026 08:20:58 AM",
+        "ERT": "12/23/2026 02:00:00 PM",
+        "MemoCauseCd": 21,
+        "MemoCauseCdDesc": "Pole Upgrade",
+        "CrewStatusCd": 4,
+        "CrewStatusCdDesc": "Work is in progress.",
+        "ResultCd": 1,
+        "ResultCdDesc": "Enhancing Reliability",
+        "ERTCd": 6,
+        "created_user": null,
+        "created_date": null,
+        "last_edited_user": null,
+        "last_edited_date": null,
+        "ERT_LOC": "Most up by ",
+        "RO_Group_Numbers": null,
+        "Future_RO_Groups": null,
+        "Flag": 1,
+        "Circuit_Number": null,
+        "Status": "ACTIVE",
+        "OutageType": null,
+        "ProblemCode": "18",
+        "feed": "active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.26988490586533,
+          33.890228646463981
+        ]
+      },
+      "properties": {
+        "OBJECTID": 23,
+        "CountyName": "LOS ANGELES",
+        "CityName": "WEST COMPTON",
+        "NoOfAffectedCust_Inci": 30,
+        "ZipcodeName": "90248",
+        "DistrictNo": "32",
+        "IncidentType": "PO",
+        "IncidentId": 137082700,
+        "SectorNo": "LIGHTHIPE",
+        "JobStatus": "W",
+        "OanNo": 800600405,
+        "OutageStartDateTime": 1798017392000,
+        "LastChngDateTime": "12/23/2026 09:31:01 AM",
+        "ERT": "12/23/2026 06:00:00 PM",
+        "MemoCauseCd": 7,
+        "MemoCauseCdDesc": "Upgrading Equipment",
+        "CrewStatusCd": 3,
+        "CrewStatusCdDesc": "Our crews are on the way. ",
+        "ResultCd": 1,
+        "ResultCdDesc": "Enhancing Reliability",
+        "ERTCd": 6,
+        "created_user": null,
+        "created_date": null,
+        "last_edited_user": null,
+        "last_edited_date": null,
+        "ERT_LOC": "Most up by ",
+        "RO_Group_Numbers": null,
+        "Future_RO_Groups": null,
+        "Flag": 1,
+        "Circuit_Number": null,
+        "Status": "ACTIVE",
+        "OutageType": null,
+        "ProblemCode": "06",
+        "feed": "active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.38305889642368,
+          33.873448079317626
+        ]
+      },
+      "properties": {
+        "OBJECTID": 25,
+        "CountyName": "LOS ANGELES",
+        "CityName": "MANHATTAN BEACH",
+        "NoOfAffectedCust_Inci": 83,
+        "ZipcodeName": "90266",
+        "DistrictNo": "44",
+        "IncidentType": "PO",
+        "IncidentId": 137083459,
+        "SectorNo": "EL NIDO",
+        "JobStatus": "W",
+        "OanNo": 800600490,
+        "OutageStartDateTime": 1798014600000,
+        "LastChngDateTime": "12/23/2026 08:33:05 AM",
+        "ERT": "12/23/2026 04:30:00 PM",
+        "MemoCauseCd": 7,
+        "MemoCauseCdDesc": "Upgrading Equipment",
+        "CrewStatusCd": 4,
+        "CrewStatusCdDesc": "Work is in progress.",
+        "ResultCd": 1,
+        "ResultCdDesc": "Enhancing Reliability",
+        "ERTCd": 6,
+        "created_user": null,
+        "created_date": null,
+        "last_edited_user": null,
+        "last_edited_date": null,
+        "ERT_LOC": "Most up by ",
+        "RO_Group_Numbers": null,
+        "Future_RO_Groups": null,
+        "Flag": 1,
+        "Circuit_Number": null,
+        "Status": "ACTIVE",
+        "OutageType": null,
+        "ProblemCode": "18",
+        "feed": "active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.20018176363294,
+          34.669489765624057
+        ]
+      },
+      "properties": {
+        "OBJECTID": 27,
+        "CountyName": "LOS ANGELES",
+        "CityName": "LANCASTER",
+        "NoOfAffectedCust_Inci": 17,
+        "ZipcodeName": "93536",
+        "DistrictNo": "36",
+        "IncidentType": "PO",
+        "IncidentId": 137099166,
+        "SectorNo": "VINCENT",
+        "JobStatus": "W",
+        "OanNo": 800601343,
+        "OutageStartDateTime": 1798014665000,
+        "LastChngDateTime": "12/23/2026 09:08:01 AM",
+        "ERT": "12/23/2026 03:00:00 PM",
+        "MemoCauseCd": 21,
+        "MemoCauseCdDesc": "Pole Upgrade",
+        "CrewStatusCd": 4,
+        "CrewStatusCdDesc": "Work is in progress.",
+        "ResultCd": 1,
+        "ResultCdDesc": "Enhancing Reliability",
+        "ERTCd": 6,
+        "created_user": null,
+        "created_date": null,
+        "last_edited_user": null,
+        "last_edited_date": null,
+        "ERT_LOC": "Most up by ",
+        "RO_Group_Numbers": null,
+        "Future_RO_Groups": null,
+        "Flag": 1,
+        "Circuit_Number": null,
+        "Status": "ACTIVE",
+        "OutageType": null,
+        "ProblemCode": "06",
+        "feed": "active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -118.03143821327944,
           34.08081727077748
         ]
       },
       "properties": {
-        "OBJECTID": 4,
+        "OBJECTID": 28,
         "CountyName": "LOS ANGELES",
         "CityName": "EL MONTE",
         "NoOfAffectedCust_Inci": 15,
@@ -70,8 +438,8 @@
         "JobStatus": "W",
         "OanNo": 800603312,
         "OutageStartDateTime": 1797961680000,
-        "LastChngDateTime": "12/23/2026 06:30:12 AM",
-        "ERT": "12/23/2026 11:00:00 AM",
+        "LastChngDateTime": "12/23/2026 12:04:56 PM",
+        "ERT": "12/23/2026 02:15:00 PM",
         "MemoCauseCd": 16,
         "MemoCauseCdDesc": "Equipment Problems",
         "CrewStatusCd": 4,
@@ -99,37 +467,37 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -118.08443029362371,
-          33.880293153720885
+          -119.18413151510467,
+          34.306947740814927
         ]
       },
       "properties": {
-        "OBJECTID": 6,
-        "CountyName": "LOS ANGELES",
-        "CityName": "ARTESIA",
-        "NoOfAffectedCust_Inci": 7,
-        "ZipcodeName": "90701",
-        "DistrictNo": "46",
+        "OBJECTID": 29,
+        "CountyName": "VENTURA",
+        "CityName": "Unincorporated Area",
+        "NoOfAffectedCust_Inci": 2,
+        "ZipcodeName": "93060",
+        "DistrictNo": "39",
         "IncidentType": "PO",
-        "IncidentId": 137080756,
-        "SectorNo": "LIGHTHIPE",
-        "JobStatus": "D",
-        "OanNo": 800600268,
-        "OutageStartDateTime": 1797976800000,
-        "LastChngDateTime": "12/23/2026 03:58:44 AM",
-        "ERT": "Most up by 12/23/2026 07:00:00 AM",
-        "MemoCauseCd": 21,
-        "MemoCauseCdDesc": "Pole Upgrade",
-        "CrewStatusCd": 9,
-        "CrewStatusCdDesc": "We have completed this repair.",
+        "IncidentId": 137082816,
+        "SectorNo": "SANTA CLARA",
+        "JobStatus": "W",
+        "OanNo": 800600441,
+        "OutageStartDateTime": 1798018200000,
+        "LastChngDateTime": "12/23/2026 09:38:02 AM",
+        "ERT": "12/23/2026 03:30:00 PM",
+        "MemoCauseCd": 7,
+        "MemoCauseCdDesc": "Upgrading Equipment",
+        "CrewStatusCd": 4,
+        "CrewStatusCdDesc": "Work is in progress.",
         "ResultCd": 1,
         "ResultCdDesc": "Enhancing Reliability",
-        "ERTCd": 9,
+        "ERTCd": 6,
         "created_user": null,
         "created_date": null,
         "last_edited_user": null,
         "last_edited_date": null,
-        "ERT_LOC": "Most up by 12/23/2026 07:00:00 AM",
+        "ERT_LOC": "Most up by ",
         "RO_Group_Numbers": null,
         "Future_RO_Groups": null,
         "Flag": 1,
@@ -145,12 +513,380 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -119.24449898671374,
+          34.451138075182492
+        ]
+      },
+      "properties": {
+        "OBJECTID": 33,
+        "CountyName": "VENTURA",
+        "CityName": "OJAI",
+        "NoOfAffectedCust_Inci": 78,
+        "ZipcodeName": "93023",
+        "DistrictNo": "39",
+        "IncidentType": "PO",
+        "IncidentId": 137082839,
+        "SectorNo": "SANTA CLARA",
+        "JobStatus": "W",
+        "OanNo": 800600239,
+        "OutageStartDateTime": 1798023600000,
+        "LastChngDateTime": "12/23/2026 11:11:36 AM",
+        "ERT": "12/23/2026 03:00:00 PM",
+        "MemoCauseCd": 7,
+        "MemoCauseCdDesc": "Upgrading Equipment",
+        "CrewStatusCd": 4,
+        "CrewStatusCdDesc": "Work is in progress.",
+        "ResultCd": 1,
+        "ResultCdDesc": "Enhancing Reliability",
+        "ERTCd": 6,
+        "created_user": null,
+        "created_date": null,
+        "last_edited_user": null,
+        "last_edited_date": null,
+        "ERT_LOC": "Most up by ",
+        "RO_Group_Numbers": null,
+        "Future_RO_Groups": null,
+        "Flag": 1,
+        "Circuit_Number": null,
+        "Status": "ACTIVE",
+        "OutageType": null,
+        "ProblemCode": "18",
+        "feed": "active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.84948882368322,
+          34.081980362806718
+        ]
+      },
+      "properties": {
+        "OBJECTID": 35,
+        "CountyName": "LOS ANGELES",
+        "CityName": "COVINA",
+        "NoOfAffectedCust_Inci": 74,
+        "ZipcodeName": "91724",
+        "DistrictNo": "26",
+        "IncidentType": "PO",
+        "IncidentId": 137059943,
+        "SectorNo": "MIRA LOMA",
+        "JobStatus": "W",
+        "OanNo": 800598822,
+        "OutageStartDateTime": 1798014811000,
+        "LastChngDateTime": "12/23/2026 11:29:54 AM",
+        "ERT": "12/23/2026 04:00:00 PM",
+        "MemoCauseCd": 21,
+        "MemoCauseCdDesc": "Pole Upgrade",
+        "CrewStatusCd": 4,
+        "CrewStatusCdDesc": "Work is in progress.",
+        "ResultCd": 1,
+        "ResultCdDesc": "Enhancing Reliability",
+        "ERTCd": 6,
+        "created_user": null,
+        "created_date": null,
+        "last_edited_user": null,
+        "last_edited_date": null,
+        "ERT_LOC": "Most up by ",
+        "RO_Group_Numbers": null,
+        "Future_RO_Groups": null,
+        "Flag": 1,
+        "Circuit_Number": null,
+        "Status": "ACTIVE",
+        "OutageType": null,
+        "ProblemCode": "20",
+        "feed": "active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.17078252117614,
+          34.056983404012961
+        ]
+      },
+      "properties": {
+        "OBJECTID": 38,
+        "CountyName": "LOS ANGELES",
+        "CityName": "EAST LOS ANGELES",
+        "NoOfAffectedCust_Inci": 2,
+        "ZipcodeName": "90063",
+        "DistrictNo": "22",
+        "IncidentType": "PO",
+        "IncidentId": 137083391,
+        "SectorNo": "MESA",
+        "JobStatus": "D",
+        "OanNo": 800600509,
+        "OutageStartDateTime": 1798012800000,
+        "LastChngDateTime": "12/23/2026 11:39:16 AM",
+        "ERT": "12/23/2026 03:00:00 PM",
+        "MemoCauseCd": 7,
+        "MemoCauseCdDesc": "Upgrading Equipment",
+        "CrewStatusCd": 4,
+        "CrewStatusCdDesc": "Work is in progress.",
+        "ResultCd": 1,
+        "ResultCdDesc": "Enhancing Reliability",
+        "ERTCd": 6,
+        "created_user": null,
+        "created_date": null,
+        "last_edited_user": null,
+        "last_edited_date": null,
+        "ERT_LOC": "Most up by ",
+        "RO_Group_Numbers": null,
+        "Future_RO_Groups": null,
+        "Flag": 1,
+        "Circuit_Number": null,
+        "Status": "ACTIVE",
+        "OutageType": null,
+        "ProblemCode": "18",
+        "feed": "active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.25018791134644,
+          33.981692927559017
+        ]
+      },
+      "properties": {
+        "OBJECTID": 39,
+        "CountyName": "LOS ANGELES",
+        "CityName": "FLORENCE-GRAHAM",
+        "NoOfAffectedCust_Inci": 22,
+        "ZipcodeName": "90001",
+        "DistrictNo": "32",
+        "IncidentType": "QI",
+        "IncidentId": 137155653,
+        "SectorNo": "LIGHTHIPE",
+        "JobStatus": "W",
+        "OanNo": 800603338,
+        "OutageStartDateTime": 1798009220000,
+        "LastChngDateTime": "12/23/2026 10:25:57 AM",
+        "ERT": "Most up by 12/23/2026 01:00:00 PM",
+        "MemoCauseCd": 16,
+        "MemoCauseCdDesc": "Equipment Problems",
+        "CrewStatusCd": 4,
+        "CrewStatusCdDesc": "Work is in progress.",
+        "ResultCd": 0,
+        "ResultCdDesc": "Not Available",
+        "ERTCd": 5,
+        "created_user": null,
+        "created_date": null,
+        "last_edited_user": null,
+        "last_edited_date": null,
+        "ERT_LOC": "Most up by 12/23/2026 01:00:00 PM",
+        "RO_Group_Numbers": null,
+        "Future_RO_Groups": null,
+        "Flag": 1,
+        "Circuit_Number": null,
+        "Status": "ACTIVE",
+        "OutageType": null,
+        "ProblemCode": "01",
+        "feed": "active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.70588048358613,
+          34.032044040746925
+        ]
+      },
+      "properties": {
+        "OBJECTID": 40,
+        "CountyName": "LOS ANGELES",
+        "CityName": "MALIBU",
+        "NoOfAffectedCust_Inci": 138,
+        "ZipcodeName": "90265",
+        "DistrictNo": "35",
+        "IncidentType": "PO",
+        "IncidentId": 137093978,
+        "SectorNo": "MOORPARK",
+        "JobStatus": "W",
+        "OanNo": 800601120,
+        "OutageStartDateTime": 1798012800000,
+        "LastChngDateTime": "12/23/2026 11:30:23 AM",
+        "ERT": "12/23/2026 04:00:00 PM",
+        "MemoCauseCd": 7,
+        "MemoCauseCdDesc": "Upgrading Equipment",
+        "CrewStatusCd": 4,
+        "CrewStatusCdDesc": "Work is in progress.",
+        "ResultCd": 1,
+        "ResultCdDesc": "Enhancing Reliability",
+        "ERTCd": 6,
+        "created_user": null,
+        "created_date": null,
+        "last_edited_user": null,
+        "last_edited_date": null,
+        "ERT_LOC": "Most up by ",
+        "RO_Group_Numbers": null,
+        "Future_RO_Groups": null,
+        "Flag": 1,
+        "Circuit_Number": null,
+        "Status": "ACTIVE",
+        "OutageType": null,
+        "ProblemCode": "18",
+        "feed": "active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.1697377733142,
+          34.058002479599338
+        ]
+      },
+      "properties": {
+        "OBJECTID": 43,
+        "CountyName": "LOS ANGELES",
+        "CityName": "EAST LOS ANGELES",
+        "NoOfAffectedCust_Inci": 32,
+        "ZipcodeName": "90063",
+        "DistrictNo": "22",
+        "IncidentType": "PO",
+        "IncidentId": 137083409,
+        "SectorNo": "MESA",
+        "JobStatus": "W",
+        "OanNo": 800600510,
+        "OutageStartDateTime": 1798012800000,
+        "LastChngDateTime": "12/23/2026 10:55:30 AM",
+        "ERT": "12/23/2026 03:00:00 PM",
+        "MemoCauseCd": 7,
+        "MemoCauseCdDesc": "Upgrading Equipment",
+        "CrewStatusCd": 4,
+        "CrewStatusCdDesc": "Work is in progress.",
+        "ResultCd": 1,
+        "ResultCdDesc": "Enhancing Reliability",
+        "ERTCd": 6,
+        "created_user": null,
+        "created_date": null,
+        "last_edited_user": null,
+        "last_edited_date": null,
+        "ERT_LOC": "Most up by ",
+        "RO_Group_Numbers": null,
+        "Future_RO_Groups": null,
+        "Flag": 1,
+        "Circuit_Number": null,
+        "Status": "ACTIVE",
+        "OutageType": null,
+        "ProblemCode": "18",
+        "feed": "active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.07338679179632,
+          34.110455048843463
+        ]
+      },
+      "properties": {
+        "OBJECTID": 44,
+        "CountyName": "LOS ANGELES",
+        "CityName": "TEMPLE CITY",
+        "NoOfAffectedCust_Inci": 26,
+        "ZipcodeName": "91780",
+        "DistrictNo": "27",
+        "IncidentType": "PO",
+        "IncidentId": 137083223,
+        "SectorNo": "MESA",
+        "JobStatus": "W",
+        "OanNo": 800600505,
+        "OutageStartDateTime": 1798021447000,
+        "LastChngDateTime": "12/23/2026 11:05:10 AM",
+        "ERT": "12/23/2026 03:00:00 PM",
+        "MemoCauseCd": 7,
+        "MemoCauseCdDesc": "Upgrading Equipment",
+        "CrewStatusCd": 4,
+        "CrewStatusCdDesc": "Work is in progress.",
+        "ResultCd": 1,
+        "ResultCdDesc": "Enhancing Reliability",
+        "ERTCd": 6,
+        "created_user": null,
+        "created_date": null,
+        "last_edited_user": null,
+        "last_edited_date": null,
+        "ERT_LOC": "Most up by ",
+        "RO_Group_Numbers": null,
+        "Future_RO_Groups": null,
+        "Flag": 1,
+        "Circuit_Number": null,
+        "Status": "ACTIVE",
+        "OutageType": null,
+        "ProblemCode": "18",
+        "feed": "active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.45257228033208,
+          34.023242594161481
+        ]
+      },
+      "properties": {
+        "OBJECTID": 45,
+        "CountyName": "LOS ANGELES",
+        "CityName": "SANTA MONICA",
+        "NoOfAffectedCust_Inci": 242,
+        "ZipcodeName": "90405",
+        "DistrictNo": "42",
+        "IncidentType": "Not Available",
+        "IncidentId": 137157034,
+        "SectorNo": "EL NIDO",
+        "JobStatus": "F",
+        "OanNo": 800603459,
+        "OutageStartDateTime": 1798027541000,
+        "LastChngDateTime": "12/23/2026 12:27:31 PM",
+        "ERT": "Not Available",
+        "MemoCauseCd": 15,
+        "MemoCauseCdDesc": "Analyzing Problem",
+        "CrewStatusCd": 2,
+        "CrewStatusCdDesc": "We have notified our repair crews. ",
+        "ResultCd": 0,
+        "ResultCdDesc": "Not Available",
+        "ERTCd": 2,
+        "created_user": null,
+        "created_date": null,
+        "last_edited_user": null,
+        "last_edited_date": null,
+        "ERT_LOC": "Most up by 12/23/2026 02:00:00 PM",
+        "RO_Group_Numbers": null,
+        "Future_RO_Groups": null,
+        "Flag": 1,
+        "Circuit_Number": null,
+        "Status": "ACTIVE",
+        "OutageType": null,
+        "ProblemCode": "03",
+        "feed": "active"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -118.27854964276922,
           33.892491532955411
         ]
       },
       "properties": {
-        "OBJECTID": 4,
+        "OBJECTID": 3,
         "CountyName": "LOS ANGELES",
         "CityName": "WEST COMPTON",
         "NoOfAffectedCust_Inci": 11,
@@ -421,12 +1157,58 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -118.39547260663879,
+          34.016839112472994
+        ]
+      },
+      "properties": {
+        "OBJECTID": 15,
+        "CountyName": "LOS ANGELES",
+        "CityName": "CULVER CITY",
+        "NoOfAffectedCust_Inci": 48,
+        "ZipcodeName": "90232",
+        "DistrictNo": "42",
+        "IncidentType": "PO",
+        "IncidentId": 137147199,
+        "SectorNo": "EL NIDO",
+        "JobStatus": "Z",
+        "OanNo": 800602917,
+        "OutageStartDateTime": 1799224200000,
+        "LastChngDateTime": "12/21/2026 03:04:47 PM",
+        "ERT": "01/06/2027 02:00:00 PM",
+        "MemoCauseCd": 7,
+        "MemoCauseCdDesc": "Upgrading Equipment",
+        "CrewStatusCd": 4,
+        "CrewStatusCdDesc": "Work is in progress.",
+        "ResultCd": 1,
+        "ResultCdDesc": "Enhancing Reliability",
+        "ERTCd": 6,
+        "created_user": null,
+        "created_date": null,
+        "last_edited_user": null,
+        "last_edited_date": null,
+        "ERT_LOC": "Most up by ",
+        "RO_Group_Numbers": null,
+        "Future_RO_Groups": null,
+        "Flag": 1,
+        "Circuit_Number": null,
+        "Status": "ACTIVE",
+        "OutageType": "S",
+        "ProblemCode": "06",
+        "feed": "scheduled"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -118.86946625612455,
           34.180081247603567
         ]
       },
       "properties": {
-        "OBJECTID": 16,
+        "OBJECTID": 17,
         "CountyName": "VENTURA",
         "CityName": "THOUSAND OAKS",
         "NoOfAffectedCust_Inci": 59,
@@ -472,7 +1254,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 20,
+        "OBJECTID": 22,
         "CountyName": "LOS ANGELES",
         "CityName": "GLENDORA",
         "NoOfAffectedCust_Inci": 21,
@@ -518,7 +1300,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 21,
+        "OBJECTID": 23,
         "CountyName": "LOS ANGELES",
         "CityName": "VAL VERDE",
         "NoOfAffectedCust_Inci": 6,
@@ -564,7 +1346,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 24,
+        "OBJECTID": 26,
         "CountyName": "LOS ANGELES",
         "CityName": "GARDENA",
         "NoOfAffectedCust_Inci": 0,
@@ -610,7 +1392,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 26,
+        "OBJECTID": 28,
         "CountyName": "LOS ANGELES",
         "CityName": "Unincorporated Area",
         "NoOfAffectedCust_Inci": 1,
@@ -656,7 +1438,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 30,
+        "OBJECTID": 31,
         "CountyName": "LOS ANGELES",
         "CityName": "INGLEWOOD",
         "NoOfAffectedCust_Inci": 7,
@@ -702,7 +1484,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 34,
+        "OBJECTID": 35,
         "CountyName": "LOS ANGELES",
         "CityName": "MONROVIA",
         "NoOfAffectedCust_Inci": 18,
@@ -748,7 +1530,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 35,
+        "OBJECTID": 36,
         "CountyName": "LOS ANGELES",
         "CityName": "SANTA CLARITA",
         "NoOfAffectedCust_Inci": 1,
@@ -794,7 +1576,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 37,
+        "OBJECTID": 38,
         "CountyName": "VENTURA",
         "CityName": "Unincorporated Area",
         "NoOfAffectedCust_Inci": 1,
@@ -827,52 +1609,6 @@
         "Status": "ACTIVE",
         "OutageType": "S",
         "ProblemCode": "14",
-        "feed": "scheduled"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -118.08010150361071,
-          34.07735647663899
-        ]
-      },
-      "properties": {
-        "OBJECTID": 38,
-        "CountyName": "LOS ANGELES",
-        "CityName": "ROSEMEAD",
-        "NoOfAffectedCust_Inci": 16,
-        "ZipcodeName": "91770",
-        "DistrictNo": "22",
-        "IncidentType": "PO",
-        "IncidentId": 137094025,
-        "SectorNo": "MESA",
-        "JobStatus": "Z",
-        "OanNo": 800601140,
-        "OutageStartDateTime": 1798012800000,
-        "LastChngDateTime": "12/14/2026 05:47:20 PM",
-        "ERT": "12/23/2026 03:00:00 PM",
-        "MemoCauseCd": 7,
-        "MemoCauseCdDesc": "Upgrading Equipment",
-        "CrewStatusCd": 4,
-        "CrewStatusCdDesc": "Work is in progress.",
-        "ResultCd": 1,
-        "ResultCdDesc": "Enhancing Reliability",
-        "ERTCd": 6,
-        "created_user": null,
-        "created_date": null,
-        "last_edited_user": null,
-        "last_edited_date": null,
-        "ERT_LOC": "Most up by ",
-        "RO_Group_Numbers": null,
-        "Future_RO_Groups": null,
-        "Flag": 1,
-        "Circuit_Number": null,
-        "Status": "ACTIVE",
-        "OutageType": "S",
-        "ProblemCode": "18",
         "feed": "scheduled"
       }
     },
@@ -943,7 +1679,7 @@
         "SectorNo": "VILLA PARK",
         "JobStatus": "Z",
         "OanNo": 800601197,
-        "OutageStartDateTime": 1798012800000,
+        "OutageStartDateTime": 1799136000000,
         "LastChngDateTime": "12/21/2026 10:16:53 AM",
         "ERT": "01/05/2027 10:00:00 AM",
         "MemoCauseCd": 7,
@@ -1019,104 +1755,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -118.17164472149088,
-          34.056459091032274
-        ]
-      },
-      "properties": {
-        "OBJECTID": 47,
-        "CountyName": "LOS ANGELES",
-        "CityName": "EAST LOS ANGELES",
-        "NoOfAffectedCust_Inci": 3,
-        "ZipcodeName": "90063",
-        "DistrictNo": "22",
-        "IncidentType": "PO",
-        "IncidentId": 137110281,
-        "SectorNo": "MESA",
-        "JobStatus": "Z",
-        "OanNo": 800601810,
-        "OutageStartDateTime": 1798012800000,
-        "LastChngDateTime": "12/17/2026 10:09:35 AM",
-        "ERT": "12/23/2026 03:00:00 PM",
-        "MemoCauseCd": 7,
-        "MemoCauseCdDesc": "Upgrading Equipment",
-        "CrewStatusCd": 4,
-        "CrewStatusCdDesc": "Work is in progress.",
-        "ResultCd": 1,
-        "ResultCdDesc": "Enhancing Reliability",
-        "ERTCd": 6,
-        "created_user": null,
-        "created_date": null,
-        "last_edited_user": null,
-        "last_edited_date": null,
-        "ERT_LOC": "Most up by ",
-        "RO_Group_Numbers": null,
-        "Future_RO_Groups": null,
-        "Flag": 1,
-        "Circuit_Number": null,
-        "Status": "ACTIVE",
-        "OutageType": "S",
-        "ProblemCode": "18",
-        "feed": "scheduled"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -118.125104150176,
-          34.198282002229909
-        ]
-      },
-      "properties": {
-        "OBJECTID": 48,
-        "CountyName": "LOS ANGELES",
-        "CityName": "ALTADENA",
-        "NoOfAffectedCust_Inci": 4,
-        "ZipcodeName": "91001",
-        "DistrictNo": "27",
-        "IncidentType": "PO",
-        "IncidentId": 137110331,
-        "SectorNo": "MESA",
-        "JobStatus": "Z",
-        "OanNo": 800601886,
-        "OutageStartDateTime": 1798021800000,
-        "LastChngDateTime": "12/17/2026 10:16:45 AM",
-        "ERT": "12/23/2026 12:30:00 PM",
-        "MemoCauseCd": 7,
-        "MemoCauseCdDesc": "Upgrading Equipment",
-        "CrewStatusCd": 4,
-        "CrewStatusCdDesc": "Work is in progress.",
-        "ResultCd": 1,
-        "ResultCdDesc": "Enhancing Reliability",
-        "ERTCd": 6,
-        "created_user": null,
-        "created_date": null,
-        "last_edited_user": null,
-        "last_edited_date": null,
-        "ERT_LOC": "Most up by ",
-        "RO_Group_Numbers": null,
-        "Future_RO_Groups": null,
-        "Flag": 1,
-        "Circuit_Number": null,
-        "Status": "ACTIVE",
-        "OutageType": "S",
-        "ProblemCode": "18",
-        "feed": "scheduled"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -118.66795737802829,
           34.270744576554556
         ]
       },
       "properties": {
-        "OBJECTID": 49,
+        "OBJECTID": 48,
         "CountyName": "VENTURA",
         "CityName": "SIMI VALLEY",
         "NoOfAffectedCust_Inci": 67,
@@ -1132,6 +1776,52 @@
         "ERT": "01/05/2027 04:00:00 PM",
         "MemoCauseCd": 22,
         "MemoCauseCdDesc": "Transformer Upgrade",
+        "CrewStatusCd": 4,
+        "CrewStatusCdDesc": "Work is in progress.",
+        "ResultCd": 1,
+        "ResultCdDesc": "Enhancing Reliability",
+        "ERTCd": 6,
+        "created_user": null,
+        "created_date": null,
+        "last_edited_user": null,
+        "last_edited_date": null,
+        "ERT_LOC": "Most up by ",
+        "RO_Group_Numbers": null,
+        "Future_RO_Groups": null,
+        "Flag": 1,
+        "Circuit_Number": null,
+        "Status": "ACTIVE",
+        "OutageType": "S",
+        "ProblemCode": "18",
+        "feed": "scheduled"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -117.72149153229729,
+          34.087887723533321
+        ]
+      },
+      "properties": {
+        "OBJECTID": 51,
+        "CountyName": "LOS ANGELES",
+        "CityName": "CLAREMONT",
+        "NoOfAffectedCust_Inci": 79,
+        "ZipcodeName": "91711",
+        "DistrictNo": "26",
+        "IncidentType": "PO",
+        "IncidentId": 137155654,
+        "SectorNo": "MIRA LOMA",
+        "JobStatus": "Z",
+        "OanNo": 800603316,
+        "OutageStartDateTime": 1798617600000,
+        "LastChngDateTime": "12/23/2026 07:00:41 AM",
+        "ERT": "12/30/2026 04:00:00 PM",
+        "MemoCauseCd": 7,
+        "MemoCauseCdDesc": "Upgrading Equipment",
         "CrewStatusCd": 4,
         "CrewStatusCdDesc": "Work is in progress.",
         "ResultCd": 1,
@@ -1346,7 +2036,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 69,
+        "OBJECTID": 68,
         "CountyName": "LOS ANGELES",
         "CityName": "DOWNEY",
         "NoOfAffectedCust_Inci": 5,
@@ -1392,7 +2082,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 70,
+        "OBJECTID": 69,
         "CountyName": "VENTURA",
         "CityName": "Unincorporated Area",
         "NoOfAffectedCust_Inci": 9,
@@ -1438,7 +2128,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 73,
+        "OBJECTID": 70,
         "CountyName": "LOS ANGELES",
         "CityName": "MALIBU",
         "NoOfAffectedCust_Inci": 1,
@@ -1484,7 +2174,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 74,
+        "OBJECTID": 72,
         "CountyName": "VENTURA",
         "CityName": "THOUSAND OAKS",
         "NoOfAffectedCust_Inci": 1,
@@ -1530,7 +2220,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 82,
+        "OBJECTID": 79,
         "CountyName": "LOS ANGELES",
         "CityName": "PALMDALE",
         "NoOfAffectedCust_Inci": 34,
@@ -1576,7 +2266,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 84,
+        "OBJECTID": 83,
         "CountyName": "LOS ANGELES",
         "CityName": "HUNTINGTON PARK",
         "NoOfAffectedCust_Inci": 2,
@@ -1622,7 +2312,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 87,
+        "OBJECTID": 86,
         "CountyName": "LOS ANGELES",
         "CityName": "NORWALK",
         "NoOfAffectedCust_Inci": 12,
@@ -1668,7 +2358,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 89,
+        "OBJECTID": 88,
         "CountyName": "LOS ANGELES",
         "CityName": "ALTADENA",
         "NoOfAffectedCust_Inci": 9,
@@ -1714,7 +2404,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 92,
+        "OBJECTID": 91,
         "CountyName": "LOS ANGELES",
         "CityName": "MANHATTAN BEACH",
         "NoOfAffectedCust_Inci": 1,
@@ -1806,7 +2496,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 100,
+        "OBJECTID": 99,
         "CountyName": "LOS ANGELES",
         "CityName": "EAST PASADENA",
         "NoOfAffectedCust_Inci": 24,
@@ -1898,7 +2588,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 106,
+        "OBJECTID": 107,
         "CountyName": "VENTURA",
         "CityName": "FILLMORE",
         "NoOfAffectedCust_Inci": 1,
@@ -1944,7 +2634,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 108,
+        "OBJECTID": 109,
         "CountyName": "VENTURA",
         "CityName": "THOUSAND OAKS",
         "NoOfAffectedCust_Inci": 12,
@@ -1990,7 +2680,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 110,
+        "OBJECTID": 112,
         "CountyName": "LOS ANGELES",
         "CityName": "ALHAMBRA",
         "NoOfAffectedCust_Inci": 175,
@@ -2036,7 +2726,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 113,
+        "OBJECTID": 114,
         "CountyName": "LOS ANGELES",
         "CityName": "LONG BEACH",
         "NoOfAffectedCust_Inci": 21,
@@ -2082,7 +2772,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 114,
+        "OBJECTID": 115,
         "CountyName": "LOS ANGELES",
         "CityName": "COVINA",
         "NoOfAffectedCust_Inci": 58,
@@ -2115,52 +2805,6 @@
         "Status": "ACTIVE",
         "OutageType": "S",
         "ProblemCode": "20",
-        "feed": "scheduled"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -117.95621536020739,
-          33.965251787124487
-        ]
-      },
-      "properties": {
-        "OBJECTID": 115,
-        "CountyName": "LOS ANGELES",
-        "CityName": "LA HABRA HEIGHTS",
-        "NoOfAffectedCust_Inci": 2,
-        "ZipcodeName": "90631",
-        "DistrictNo": "48",
-        "IncidentType": "PO",
-        "IncidentId": 137099095,
-        "SectorNo": "VILLA PARK",
-        "JobStatus": "Z",
-        "OanNo": 800601271,
-        "OutageStartDateTime": 1798012800000,
-        "LastChngDateTime": "12/15/2026 01:22:15 PM",
-        "ERT": "12/23/2026 10:00:00 AM",
-        "MemoCauseCd": 7,
-        "MemoCauseCdDesc": "Upgrading Equipment",
-        "CrewStatusCd": 4,
-        "CrewStatusCdDesc": "Work is in progress.",
-        "ResultCd": 1,
-        "ResultCdDesc": "Enhancing Reliability",
-        "ERTCd": 6,
-        "created_user": null,
-        "created_date": null,
-        "last_edited_user": null,
-        "last_edited_date": null,
-        "ERT_LOC": "Most up by ",
-        "RO_Group_Numbers": null,
-        "Future_RO_Groups": null,
-        "Flag": 1,
-        "Circuit_Number": null,
-        "Status": "ACTIVE",
-        "OutageType": "S",
-        "ProblemCode": "18",
         "feed": "scheduled"
       }
     },
@@ -2215,58 +2859,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -118.4182384851201,
-          34.433178455173611
-        ]
-      },
-      "properties": {
-        "OBJECTID": 121,
-        "CountyName": "LOS ANGELES",
-        "CityName": "SANTA CLARITA",
-        "NoOfAffectedCust_Inci": 0,
-        "ZipcodeName": "91387",
-        "DistrictNo": "59",
-        "IncidentType": "PO",
-        "IncidentId": 137083633,
-        "SectorNo": "SAUGUS",
-        "JobStatus": "Z",
-        "OanNo": 800600453,
-        "OutageStartDateTime": 1798016400000,
-        "LastChngDateTime": "12/12/2026 11:14:31 AM",
-        "ERT": "12/23/2026 03:00:00 PM",
-        "MemoCauseCd": 7,
-        "MemoCauseCdDesc": "Upgrading Equipment",
-        "CrewStatusCd": 4,
-        "CrewStatusCdDesc": "Work is in progress.",
-        "ResultCd": 1,
-        "ResultCdDesc": "Enhancing Reliability",
-        "ERTCd": 6,
-        "created_user": null,
-        "created_date": null,
-        "last_edited_user": null,
-        "last_edited_date": null,
-        "ERT_LOC": "Most up by ",
-        "RO_Group_Numbers": null,
-        "Future_RO_Groups": null,
-        "Flag": 1,
-        "Circuit_Number": null,
-        "Status": "ACTIVE",
-        "OutageType": "S",
-        "ProblemCode": "06",
-        "feed": "scheduled"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -119.10239112233823,
           34.273016427161537
         ]
       },
       "properties": {
-        "OBJECTID": 122,
+        "OBJECTID": 120,
         "CountyName": "VENTURA",
         "CityName": "Unincorporated Area",
         "NoOfAffectedCust_Inci": 1,
@@ -2312,7 +2910,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 125,
+        "OBJECTID": 123,
         "CountyName": "LOS ANGELES",
         "CityName": "AGOURA HILLS",
         "NoOfAffectedCust_Inci": 2,
@@ -2353,12 +2951,58 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -117.82465209940162,
+          33.958777521576323
+        ]
+      },
+      "properties": {
+        "OBJECTID": 125,
+        "CountyName": "LOS ANGELES",
+        "CityName": "Unincorporated Area",
+        "NoOfAffectedCust_Inci": 2,
+        "ZipcodeName": "91765",
+        "DistrictNo": "26",
+        "IncidentType": "PO",
+        "IncidentId": 137147446,
+        "SectorNo": "MIRA LOMA",
+        "JobStatus": "Z",
+        "OanNo": 800602945,
+        "OutageStartDateTime": 1799227800000,
+        "LastChngDateTime": "12/21/2026 04:19:10 PM",
+        "ERT": "01/06/2027 04:00:00 PM",
+        "MemoCauseCd": 7,
+        "MemoCauseCdDesc": "Upgrading Equipment",
+        "CrewStatusCd": 4,
+        "CrewStatusCdDesc": "Work is in progress.",
+        "ResultCd": 1,
+        "ResultCdDesc": "Enhancing Reliability",
+        "ERTCd": 6,
+        "created_user": null,
+        "created_date": null,
+        "last_edited_user": null,
+        "last_edited_date": null,
+        "ERT_LOC": "Most up by ",
+        "RO_Group_Numbers": null,
+        "Future_RO_Groups": null,
+        "Flag": 1,
+        "Circuit_Number": null,
+        "Status": "ACTIVE",
+        "OutageType": "S",
+        "ProblemCode": "06",
+        "feed": "scheduled"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -118.59103691208848,
           34.43612104091256
         ]
       },
       "properties": {
-        "OBJECTID": 127,
+        "OBJECTID": 126,
         "CountyName": "LOS ANGELES",
         "CityName": "SANTA CLARITA",
         "NoOfAffectedCust_Inci": 3,
@@ -2404,7 +3048,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 129,
+        "OBJECTID": 127,
         "CountyName": "LOS ANGELES",
         "CityName": "CARSON",
         "NoOfAffectedCust_Inci": 12,
@@ -2450,7 +3094,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 131,
+        "OBJECTID": 129,
         "CountyName": "LOS ANGELES",
         "CityName": "REDONDO BEACH",
         "NoOfAffectedCust_Inci": 35,
@@ -2496,7 +3140,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 132,
+        "OBJECTID": 130,
         "CountyName": "VENTURA",
         "CityName": "SIMI VALLEY",
         "NoOfAffectedCust_Inci": 42,
@@ -2537,58 +3181,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -119.25217892572448,
-          34.455523572861722
-        ]
-      },
-      "properties": {
-        "OBJECTID": 133,
-        "CountyName": "VENTURA",
-        "CityName": "OJAI",
-        "NoOfAffectedCust_Inci": 69,
-        "ZipcodeName": "93023",
-        "DistrictNo": "39",
-        "IncidentType": "PO",
-        "IncidentId": 137093996,
-        "SectorNo": "SANTA CLARA",
-        "JobStatus": "Z",
-        "OanNo": 800600899,
-        "OutageStartDateTime": 1798018200000,
-        "LastChngDateTime": "12/14/2026 05:36:59 PM",
-        "ERT": "12/23/2026 05:30:00 PM",
-        "MemoCauseCd": 7,
-        "MemoCauseCdDesc": "Upgrading Equipment",
-        "CrewStatusCd": 4,
-        "CrewStatusCdDesc": "Work is in progress.",
-        "ResultCd": 1,
-        "ResultCdDesc": "Enhancing Reliability",
-        "ERTCd": 6,
-        "created_user": null,
-        "created_date": null,
-        "last_edited_user": null,
-        "last_edited_date": null,
-        "ERT_LOC": "Most up by ",
-        "RO_Group_Numbers": null,
-        "Future_RO_Groups": null,
-        "Flag": 1,
-        "Circuit_Number": null,
-        "Status": "ACTIVE",
-        "OutageType": "S",
-        "ProblemCode": "06",
-        "feed": "scheduled"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -118.74863661700073,
           34.051308165294301
         ]
       },
       "properties": {
-        "OBJECTID": 134,
+        "OBJECTID": 131,
         "CountyName": "LOS ANGELES",
         "CityName": "Unincorporated Area",
         "NoOfAffectedCust_Inci": 20,
@@ -2634,7 +3232,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 135,
+        "OBJECTID": 132,
         "CountyName": "LOS ANGELES",
         "CityName": "WEST WHITTIER-LOS NIETOS",
         "NoOfAffectedCust_Inci": 16,
@@ -2680,7 +3278,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 138,
+        "OBJECTID": 135,
         "CountyName": "LOS ANGELES",
         "CityName": "SANTA CLARITA",
         "NoOfAffectedCust_Inci": 1,
@@ -2726,7 +3324,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 141,
+        "OBJECTID": 138,
         "CountyName": "LOS ANGELES",
         "CityName": "INGLEWOOD",
         "NoOfAffectedCust_Inci": 50,
@@ -2772,7 +3370,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 144,
+        "OBJECTID": 140,
         "CountyName": "VENTURA",
         "CityName": "SIMI VALLEY",
         "NoOfAffectedCust_Inci": 370,
@@ -2818,7 +3416,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 146,
+        "OBJECTID": 142,
         "CountyName": "LOS ANGELES",
         "CityName": "PICO RIVERA",
         "NoOfAffectedCust_Inci": 22,
@@ -2864,7 +3462,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 156,
+        "OBJECTID": 150,
         "CountyName": "LOS ANGELES",
         "CityName": "LA VERNE",
         "NoOfAffectedCust_Inci": 171,
@@ -2910,7 +3508,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 157,
+        "OBJECTID": 151,
         "CountyName": "VENTURA",
         "CityName": "CAMARILLO",
         "NoOfAffectedCust_Inci": 64,
@@ -2951,12 +3549,58 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -118.38470647941831,
+          33.84402223143789
+        ]
+      },
+      "properties": {
+        "OBJECTID": 152,
+        "CountyName": "LOS ANGELES",
+        "CityName": "REDONDO BEACH",
+        "NoOfAffectedCust_Inci": 68,
+        "ZipcodeName": "90277",
+        "DistrictNo": "44",
+        "IncidentType": "PO",
+        "IncidentId": 137147270,
+        "SectorNo": "EL NIDO",
+        "JobStatus": "Z",
+        "OanNo": 800603023,
+        "OutageStartDateTime": 1799224200000,
+        "LastChngDateTime": "12/21/2026 03:20:57 PM",
+        "ERT": "01/06/2027 04:00:00 PM",
+        "MemoCauseCd": 7,
+        "MemoCauseCdDesc": "Upgrading Equipment",
+        "CrewStatusCd": 4,
+        "CrewStatusCdDesc": "Work is in progress.",
+        "ResultCd": 1,
+        "ResultCdDesc": "Enhancing Reliability",
+        "ERTCd": 6,
+        "created_user": null,
+        "created_date": null,
+        "last_edited_user": null,
+        "last_edited_date": null,
+        "ERT_LOC": "Most up by ",
+        "RO_Group_Numbers": null,
+        "Future_RO_Groups": null,
+        "Flag": 1,
+        "Circuit_Number": null,
+        "Status": "ACTIVE",
+        "OutageType": "S",
+        "ProblemCode": "18",
+        "feed": "scheduled"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -118.37367627445374,
           34.081276753589449
         ]
       },
       "properties": {
-        "OBJECTID": 159,
+        "OBJECTID": 154,
         "CountyName": "LOS ANGELES",
         "CityName": "WEST HOLLYWOOD",
         "NoOfAffectedCust_Inci": 125,
@@ -3002,7 +3646,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 162,
+        "OBJECTID": 157,
         "CountyName": "VENTURA",
         "CityName": "MOORPARK",
         "NoOfAffectedCust_Inci": 60,
@@ -3048,7 +3692,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 167,
+        "OBJECTID": 161,
         "CountyName": "LOS ANGELES",
         "CityName": "WEST COVINA",
         "NoOfAffectedCust_Inci": 31,
@@ -3094,7 +3738,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 169,
+        "OBJECTID": 163,
         "CountyName": "LOS ANGELES",
         "CityName": "SANTA CLARITA",
         "NoOfAffectedCust_Inci": 7,
@@ -3140,7 +3784,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 170,
+        "OBJECTID": 164,
         "CountyName": "LOS ANGELES",
         "CityName": "LENNOX",
         "NoOfAffectedCust_Inci": 66,
@@ -3186,7 +3830,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 175,
+        "OBJECTID": 168,
         "CountyName": "VENTURA",
         "CityName": "MIRA MONTE",
         "NoOfAffectedCust_Inci": 81,
@@ -3232,7 +3876,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 176,
+        "OBJECTID": 169,
         "CountyName": "VENTURA",
         "CityName": "Unincorporated Area",
         "NoOfAffectedCust_Inci": 5,
@@ -3278,7 +3922,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 180,
+        "OBJECTID": 173,
         "CountyName": "VENTURA",
         "CityName": "FILLMORE",
         "NoOfAffectedCust_Inci": 13,
@@ -3324,7 +3968,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 181,
+        "OBJECTID": 174,
         "CountyName": "LOS ANGELES",
         "CityName": "LA CANADA FLINTRIDGE",
         "NoOfAffectedCust_Inci": 6,
@@ -3365,58 +4009,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -118.18345917186815,
-          33.949640862436361
-        ]
-      },
-      "properties": {
-        "OBJECTID": 186,
-        "CountyName": "LOS ANGELES",
-        "CityName": "SOUTH GATE",
-        "NoOfAffectedCust_Inci": 35,
-        "ZipcodeName": "90280",
-        "DistrictNo": "32",
-        "IncidentType": "PO",
-        "IncidentId": 137093879,
-        "SectorNo": "LIGHTHIPE",
-        "JobStatus": "Z",
-        "OanNo": 800600999,
-        "OutageStartDateTime": 1798012800000,
-        "LastChngDateTime": "12/14/2026 05:04:25 PM",
-        "ERT": "12/23/2026 02:00:00 PM",
-        "MemoCauseCd": 21,
-        "MemoCauseCdDesc": "Pole Upgrade",
-        "CrewStatusCd": 4,
-        "CrewStatusCdDesc": "Work is in progress.",
-        "ResultCd": 1,
-        "ResultCdDesc": "Enhancing Reliability",
-        "ERTCd": 6,
-        "created_user": null,
-        "created_date": null,
-        "last_edited_user": null,
-        "last_edited_date": null,
-        "ERT_LOC": "Most up by ",
-        "RO_Group_Numbers": null,
-        "Future_RO_Groups": null,
-        "Flag": 1,
-        "Circuit_Number": null,
-        "Status": "ACTIVE",
-        "OutageType": "S",
-        "ProblemCode": "18",
-        "feed": "scheduled"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -119.23707717051504,
           34.460247949971823
         ]
       },
       "properties": {
-        "OBJECTID": 187,
+        "OBJECTID": 179,
         "CountyName": "VENTURA",
         "CityName": "OJAI",
         "NoOfAffectedCust_Inci": 38,
@@ -3462,7 +4060,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 189,
+        "OBJECTID": 182,
         "CountyName": "LOS ANGELES",
         "CityName": "COMPTON",
         "NoOfAffectedCust_Inci": 40,
@@ -3503,58 +4101,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -118.26988490586533,
-          33.890228646463981
-        ]
-      },
-      "properties": {
-        "OBJECTID": 195,
-        "CountyName": "LOS ANGELES",
-        "CityName": "WEST COMPTON",
-        "NoOfAffectedCust_Inci": 30,
-        "ZipcodeName": "90248",
-        "DistrictNo": "32",
-        "IncidentType": "PO",
-        "IncidentId": 137082700,
-        "SectorNo": "LIGHTHIPE",
-        "JobStatus": "Z",
-        "OanNo": 800600405,
-        "OutageStartDateTime": 1798016400000,
-        "LastChngDateTime": "12/12/2026 04:44:59 AM",
-        "ERT": "12/23/2026 06:00:00 PM",
-        "MemoCauseCd": 7,
-        "MemoCauseCdDesc": "Upgrading Equipment",
-        "CrewStatusCd": 4,
-        "CrewStatusCdDesc": "Work is in progress.",
-        "ResultCd": 1,
-        "ResultCdDesc": "Enhancing Reliability",
-        "ERTCd": 6,
-        "created_user": null,
-        "created_date": null,
-        "last_edited_user": null,
-        "last_edited_date": null,
-        "ERT_LOC": "Most up by ",
-        "RO_Group_Numbers": null,
-        "Future_RO_Groups": null,
-        "Flag": 1,
-        "Circuit_Number": null,
-        "Status": "ACTIVE",
-        "OutageType": "S",
-        "ProblemCode": "06",
-        "feed": "scheduled"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -118.1393713992326,
           34.587459961745004
         ]
       },
       "properties": {
-        "OBJECTID": 196,
+        "OBJECTID": 187,
         "CountyName": "LOS ANGELES",
         "CityName": "PALMDALE",
         "NoOfAffectedCust_Inci": 1,
@@ -3600,7 +4152,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 198,
+        "OBJECTID": 189,
         "CountyName": "LOS ANGELES",
         "CityName": "SIERRA MADRE",
         "NoOfAffectedCust_Inci": 14,
@@ -3646,7 +4198,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 205,
+        "OBJECTID": 196,
         "CountyName": "VENTURA",
         "CityName": "Unincorporated Area",
         "NoOfAffectedCust_Inci": 0,
@@ -3692,7 +4244,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 206,
+        "OBJECTID": 197,
         "CountyName": "VENTURA",
         "CityName": "SAN BUENAVENTURA (VENTURA)",
         "NoOfAffectedCust_Inci": 63,
@@ -3738,7 +4290,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 207,
+        "OBJECTID": 198,
         "CountyName": "LOS ANGELES",
         "CityName": "SANTA CLARITA",
         "NoOfAffectedCust_Inci": 114,
@@ -3784,7 +4336,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 211,
+        "OBJECTID": 201,
         "CountyName": "VENTURA",
         "CityName": "OXNARD",
         "NoOfAffectedCust_Inci": 11,
@@ -3830,7 +4382,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 213,
+        "OBJECTID": 204,
         "CountyName": "VENTURA",
         "CityName": "SANTA PAULA",
         "NoOfAffectedCust_Inci": 34,
@@ -3876,7 +4428,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 215,
+        "OBJECTID": 206,
         "CountyName": "LOS ANGELES",
         "CityName": "LONG BEACH",
         "NoOfAffectedCust_Inci": 29,
@@ -3922,7 +4474,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 218,
+        "OBJECTID": 209,
         "CountyName": "LOS ANGELES",
         "CityName": "WEST COVINA",
         "NoOfAffectedCust_Inci": 12,
@@ -3968,7 +4520,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 219,
+        "OBJECTID": 210,
         "CountyName": "LOS ANGELES",
         "CityName": "DOWNEY",
         "NoOfAffectedCust_Inci": 88,
@@ -4009,58 +4561,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -118.38305889642368,
-          33.873448079317626
-        ]
-      },
-      "properties": {
-        "OBJECTID": 221,
-        "CountyName": "LOS ANGELES",
-        "CityName": "MANHATTAN BEACH",
-        "NoOfAffectedCust_Inci": 83,
-        "ZipcodeName": "90266",
-        "DistrictNo": "44",
-        "IncidentType": "PO",
-        "IncidentId": 137083459,
-        "SectorNo": "EL NIDO",
-        "JobStatus": "Z",
-        "OanNo": 800600490,
-        "OutageStartDateTime": 1798014600000,
-        "LastChngDateTime": "12/23/2026 05:47:45 AM",
-        "ERT": "12/23/2026 04:30:00 PM",
-        "MemoCauseCd": 7,
-        "MemoCauseCdDesc": "Upgrading Equipment",
-        "CrewStatusCd": 4,
-        "CrewStatusCdDesc": "Work is in progress.",
-        "ResultCd": 1,
-        "ResultCdDesc": "Enhancing Reliability",
-        "ERTCd": 6,
-        "created_user": null,
-        "created_date": null,
-        "last_edited_user": null,
-        "last_edited_date": null,
-        "ERT_LOC": "Most up by ",
-        "RO_Group_Numbers": null,
-        "Future_RO_Groups": null,
-        "Flag": 1,
-        "Circuit_Number": null,
-        "Status": "ACTIVE",
-        "OutageType": "S",
-        "ProblemCode": "18",
-        "feed": "scheduled"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -119.2025436097468,
           34.186384451045853
         ]
       },
       "properties": {
-        "OBJECTID": 225,
+        "OBJECTID": 216,
         "CountyName": "VENTURA",
         "CityName": "OXNARD",
         "NoOfAffectedCust_Inci": 536,
@@ -4106,7 +4612,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 227,
+        "OBJECTID": 217,
         "CountyName": "LOS ANGELES",
         "CityName": "LA HABRA HEIGHTS",
         "NoOfAffectedCust_Inci": 76,
@@ -4147,25 +4653,25 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -118.20018176363294,
-          34.669489765624057
+          -118.20512509203014,
+          33.878959352304662
         ]
       },
       "properties": {
-        "OBJECTID": 234,
+        "OBJECTID": 218,
         "CountyName": "LOS ANGELES",
-        "CityName": "LANCASTER",
-        "NoOfAffectedCust_Inci": 17,
-        "ZipcodeName": "93536",
-        "DistrictNo": "36",
+        "CityName": "LONG BEACH",
+        "NoOfAffectedCust_Inci": 21,
+        "ZipcodeName": "90805",
+        "DistrictNo": "46",
         "IncidentType": "PO",
-        "IncidentId": 137099166,
-        "SectorNo": "VINCENT",
+        "IncidentId": 137155650,
+        "SectorNo": "LIGHTHIPE",
         "JobStatus": "Z",
-        "OanNo": 800601343,
-        "OutageStartDateTime": 1798014600000,
-        "LastChngDateTime": "12/15/2026 01:41:46 PM",
-        "ERT": "12/23/2026 03:00:00 PM",
+        "OanNo": 800603337,
+        "OutageStartDateTime": 1799233200000,
+        "LastChngDateTime": "12/23/2026 06:59:29 AM",
+        "ERT": "01/06/2027 06:00:00 PM",
         "MemoCauseCd": 21,
         "MemoCauseCdDesc": "Pole Upgrade",
         "CrewStatusCd": 4,
@@ -4193,25 +4699,25 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -119.18413151510467,
-          34.306947740814927
+          -117.86205555472044,
+          34.145433698967246
         ]
       },
       "properties": {
-        "OBJECTID": 238,
-        "CountyName": "VENTURA",
-        "CityName": "Unincorporated Area",
-        "NoOfAffectedCust_Inci": 2,
-        "ZipcodeName": "93060",
-        "DistrictNo": "39",
+        "OBJECTID": 222,
+        "CountyName": "LOS ANGELES",
+        "CityName": "GLENDORA",
+        "NoOfAffectedCust_Inci": 0,
+        "ZipcodeName": "91741",
+        "DistrictNo": "26",
         "IncidentType": "PO",
-        "IncidentId": 137082816,
-        "SectorNo": "SANTA CLARA",
+        "IncidentId": 137147560,
+        "SectorNo": "MIRA LOMA",
         "JobStatus": "Z",
-        "OanNo": 800600441,
-        "OutageStartDateTime": 1798018200000,
-        "LastChngDateTime": "12/12/2026 06:48:50 AM",
-        "ERT": "12/23/2026 03:30:00 PM",
+        "OanNo": 800603028,
+        "OutageStartDateTime": 1799222400000,
+        "LastChngDateTime": "12/21/2026 04:58:12 PM",
+        "ERT": "01/06/2027 04:00:00 PM",
         "MemoCauseCd": 7,
         "MemoCauseCdDesc": "Upgrading Equipment",
         "CrewStatusCd": 4,
@@ -4230,7 +4736,7 @@
         "Circuit_Number": null,
         "Status": "ACTIVE",
         "OutageType": "S",
-        "ProblemCode": "06",
+        "ProblemCode": "18",
         "feed": "scheduled"
       }
     },
@@ -4244,7 +4750,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 240,
+        "OBJECTID": 230,
         "CountyName": "LOS ANGELES",
         "CityName": "POMONA",
         "NoOfAffectedCust_Inci": 31,
@@ -4290,7 +4796,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 243,
+        "OBJECTID": 233,
         "CountyName": "LOS ANGELES",
         "CityName": "INGLEWOOD",
         "NoOfAffectedCust_Inci": 1062,
@@ -4302,8 +4808,8 @@
         "JobStatus": "Z",
         "OanNo": 800602269,
         "OutageStartDateTime": 1798578000000,
-        "LastChngDateTime": "12/18/2026 04:18:22 PM",
-        "ERT": "12/30/2026 03:00:00 AM",
+        "LastChngDateTime": "12/23/2026 11:22:08 AM",
+        "ERT": "12/30/2026 06:00:00 AM",
         "MemoCauseCd": 7,
         "MemoCauseCdDesc": "Upgrading Equipment",
         "CrewStatusCd": 4,
@@ -4336,7 +4842,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 244,
+        "OBJECTID": 234,
         "CountyName": "VENTURA",
         "CityName": "FILLMORE",
         "NoOfAffectedCust_Inci": 1682,
@@ -4382,7 +4888,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 247,
+        "OBJECTID": 237,
         "CountyName": "VENTURA",
         "CityName": "SIMI VALLEY",
         "NoOfAffectedCust_Inci": 53,
@@ -4428,7 +4934,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 252,
+        "OBJECTID": 241,
         "CountyName": "VENTURA",
         "CityName": "SIMI VALLEY",
         "NoOfAffectedCust_Inci": 58,
@@ -4474,7 +4980,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 253,
+        "OBJECTID": 242,
         "CountyName": "LOS ANGELES",
         "CityName": "ROLLING HILLS ESTATES",
         "NoOfAffectedCust_Inci": 104,
@@ -4520,7 +5026,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 254,
+        "OBJECTID": 243,
         "CountyName": "LOS ANGELES",
         "CityName": "SANTA MONICA",
         "NoOfAffectedCust_Inci": 9,
@@ -4566,7 +5072,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 259,
+        "OBJECTID": 250,
         "CountyName": "LOS ANGELES",
         "CityName": "LONG BEACH",
         "NoOfAffectedCust_Inci": 448,
@@ -4612,7 +5118,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 261,
+        "OBJECTID": 252,
         "CountyName": "LOS ANGELES",
         "CityName": "TORRANCE",
         "NoOfAffectedCust_Inci": 5,
@@ -4658,7 +5164,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 270,
+        "OBJECTID": 263,
         "CountyName": "VENTURA",
         "CityName": "SIMI VALLEY",
         "NoOfAffectedCust_Inci": 157,
@@ -4704,7 +5210,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 272,
+        "OBJECTID": 265,
         "CountyName": "VENTURA",
         "CityName": "OXNARD",
         "NoOfAffectedCust_Inci": 129,
@@ -4750,7 +5256,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 274,
+        "OBJECTID": 267,
         "CountyName": "LOS ANGELES",
         "CityName": "CULVER CITY",
         "NoOfAffectedCust_Inci": 7,
@@ -4796,7 +5302,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 275,
+        "OBJECTID": 268,
         "CountyName": "VENTURA",
         "CityName": "SAN BUENAVENTURA (VENTURA)",
         "NoOfAffectedCust_Inci": 57,
@@ -4842,7 +5348,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 276,
+        "OBJECTID": 269,
         "CountyName": "LOS ANGELES",
         "CityName": "DOWNEY",
         "NoOfAffectedCust_Inci": 21,
@@ -4888,7 +5394,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 278,
+        "OBJECTID": 271,
         "CountyName": "LOS ANGELES",
         "CityName": "LONG BEACH",
         "NoOfAffectedCust_Inci": 7,
@@ -4934,7 +5440,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 279,
+        "OBJECTID": 272,
         "CountyName": "VENTURA",
         "CityName": "PORT HUENEME",
         "NoOfAffectedCust_Inci": 59,
@@ -4980,7 +5486,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 280,
+        "OBJECTID": 273,
         "CountyName": "LOS ANGELES",
         "CityName": "Unincorporated Area",
         "NoOfAffectedCust_Inci": 3,
@@ -5026,7 +5532,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 281,
+        "OBJECTID": 274,
         "CountyName": "VENTURA",
         "CityName": "Unincorporated Area",
         "NoOfAffectedCust_Inci": 193,
@@ -5072,7 +5578,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 282,
+        "OBJECTID": 275,
         "CountyName": "LOS ANGELES",
         "CityName": "ARCADIA",
         "NoOfAffectedCust_Inci": 190,
@@ -5118,7 +5624,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 286,
+        "OBJECTID": 279,
         "CountyName": "LOS ANGELES",
         "CityName": "SANTA CLARITA",
         "NoOfAffectedCust_Inci": 4,
@@ -5164,7 +5670,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 287,
+        "OBJECTID": 280,
         "CountyName": "LOS ANGELES",
         "CityName": "LA MIRADA",
         "NoOfAffectedCust_Inci": 26,
@@ -5205,12 +5711,58 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -118.67477510055461,
+          34.448721767258256
+        ]
+      },
+      "properties": {
+        "OBJECTID": 283,
+        "CountyName": "LOS ANGELES",
+        "CityName": "VAL VERDE",
+        "NoOfAffectedCust_Inci": 8,
+        "ZipcodeName": "91384",
+        "DistrictNo": "59",
+        "IncidentType": "PO",
+        "IncidentId": 137146605,
+        "SectorNo": "SAUGUS",
+        "JobStatus": "Z",
+        "OanNo": 800602912,
+        "OutageStartDateTime": 1799229600000,
+        "LastChngDateTime": "12/21/2026 12:43:56 PM",
+        "ERT": "01/06/2027 03:00:00 PM",
+        "MemoCauseCd": 21,
+        "MemoCauseCdDesc": "Pole Upgrade",
+        "CrewStatusCd": 4,
+        "CrewStatusCdDesc": "Work is in progress.",
+        "ResultCd": 1,
+        "ResultCdDesc": "Enhancing Reliability",
+        "ERTCd": 6,
+        "created_user": null,
+        "created_date": null,
+        "last_edited_user": null,
+        "last_edited_date": null,
+        "ERT_LOC": "Most up by ",
+        "RO_Group_Numbers": null,
+        "Future_RO_Groups": null,
+        "Flag": 1,
+        "Circuit_Number": null,
+        "Status": "ACTIVE",
+        "OutageType": "S",
+        "ProblemCode": "06",
+        "feed": "scheduled"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -118.19581337588221,
           33.890496725276186
         ]
       },
       "properties": {
-        "OBJECTID": 291,
+        "OBJECTID": 284,
         "CountyName": "LOS ANGELES",
         "CityName": "EAST COMPTON",
         "NoOfAffectedCust_Inci": 8,
@@ -5256,7 +5808,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 294,
+        "OBJECTID": 287,
         "CountyName": "VENTURA",
         "CityName": "SIMI VALLEY",
         "NoOfAffectedCust_Inci": 76,
@@ -5302,7 +5854,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 295,
+        "OBJECTID": 288,
         "CountyName": "LOS ANGELES",
         "CityName": "BALDWIN PARK",
         "NoOfAffectedCust_Inci": 57,
@@ -5348,7 +5900,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 297,
+        "OBJECTID": 290,
         "CountyName": "LOS ANGELES",
         "CityName": "LA CANADA FLINTRIDGE",
         "NoOfAffectedCust_Inci": 43,
@@ -5389,58 +5941,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -119.24449898671374,
-          34.451138075182492
-        ]
-      },
-      "properties": {
-        "OBJECTID": 298,
-        "CountyName": "VENTURA",
-        "CityName": "OJAI",
-        "NoOfAffectedCust_Inci": 78,
-        "ZipcodeName": "93023",
-        "DistrictNo": "39",
-        "IncidentType": "PO",
-        "IncidentId": 137082839,
-        "SectorNo": "SANTA CLARA",
-        "JobStatus": "Z",
-        "OanNo": 800600239,
-        "OutageStartDateTime": 1798023600000,
-        "LastChngDateTime": "12/12/2026 07:01:04 AM",
-        "ERT": "12/23/2026 03:00:00 PM",
-        "MemoCauseCd": 7,
-        "MemoCauseCdDesc": "Upgrading Equipment",
-        "CrewStatusCd": 4,
-        "CrewStatusCdDesc": "Work is in progress.",
-        "ResultCd": 1,
-        "ResultCdDesc": "Enhancing Reliability",
-        "ERTCd": 6,
-        "created_user": null,
-        "created_date": null,
-        "last_edited_user": null,
-        "last_edited_date": null,
-        "ERT_LOC": "Most up by ",
-        "RO_Group_Numbers": null,
-        "Future_RO_Groups": null,
-        "Flag": 1,
-        "Circuit_Number": null,
-        "Status": "ACTIVE",
-        "OutageType": "S",
-        "ProblemCode": "18",
-        "feed": "scheduled"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -119.3557268203282,
           34.427075697889805
         ]
       },
       "properties": {
-        "OBJECTID": 302,
+        "OBJECTID": 294,
         "CountyName": "VENTURA",
         "CityName": "Unincorporated Area",
         "NoOfAffectedCust_Inci": 3,
@@ -5486,7 +5992,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 304,
+        "OBJECTID": 295,
         "CountyName": "VENTURA",
         "CityName": "OAK VIEW",
         "NoOfAffectedCust_Inci": 31,
@@ -5532,7 +6038,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 305,
+        "OBJECTID": 296,
         "CountyName": "VENTURA",
         "CityName": "SAN BUENAVENTURA (VENTURA)",
         "NoOfAffectedCust_Inci": 20,
@@ -5578,7 +6084,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 309,
+        "OBJECTID": 300,
         "CountyName": "VENTURA",
         "CityName": "SAN BUENAVENTURA (VENTURA)",
         "NoOfAffectedCust_Inci": 19,
@@ -5624,7 +6130,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 310,
+        "OBJECTID": 301,
         "CountyName": "LOS ANGELES",
         "CityName": "INGLEWOOD",
         "NoOfAffectedCust_Inci": 14,
@@ -5670,7 +6176,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 313,
+        "OBJECTID": 304,
         "CountyName": "VENTURA",
         "CityName": "Unincorporated Area",
         "NoOfAffectedCust_Inci": 9,
@@ -5716,7 +6222,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 314,
+        "OBJECTID": 305,
         "CountyName": "LOS ANGELES",
         "CityName": "ALHAMBRA",
         "NoOfAffectedCust_Inci": 279,
@@ -5762,7 +6268,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 318,
+        "OBJECTID": 310,
         "CountyName": "LOS ANGELES",
         "CityName": "DIAMOND BAR",
         "NoOfAffectedCust_Inci": 125,
@@ -5808,7 +6314,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 320,
+        "OBJECTID": 312,
         "CountyName": "LOS ANGELES",
         "CityName": "SANTA CLARITA",
         "NoOfAffectedCust_Inci": 374,
@@ -5854,7 +6360,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 321,
+        "OBJECTID": 313,
         "CountyName": "LOS ANGELES",
         "CityName": "HAWTHORNE",
         "NoOfAffectedCust_Inci": 15,
@@ -5895,58 +6401,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -118.10850858917556,
-          33.944652794191725
-        ]
-      },
-      "properties": {
-        "OBJECTID": 322,
-        "CountyName": "LOS ANGELES",
-        "CityName": "DOWNEY",
-        "NoOfAffectedCust_Inci": 8,
-        "ZipcodeName": "90240",
-        "DistrictNo": "47",
-        "IncidentType": "PO",
-        "IncidentId": 137116668,
-        "SectorNo": "LIGHTHIPE",
-        "JobStatus": "Z",
-        "OanNo": 800602280,
-        "OutageStartDateTime": 1798016400000,
-        "LastChngDateTime": "12/18/2026 12:23:18 PM",
-        "ERT": "12/23/2026 03:00:00 PM",
-        "MemoCauseCd": 7,
-        "MemoCauseCdDesc": "Upgrading Equipment",
-        "CrewStatusCd": 4,
-        "CrewStatusCdDesc": "Work is in progress.",
-        "ResultCd": 1,
-        "ResultCdDesc": "Enhancing Reliability",
-        "ERTCd": 6,
-        "created_user": null,
-        "created_date": null,
-        "last_edited_user": null,
-        "last_edited_date": null,
-        "ERT_LOC": "Most up by ",
-        "RO_Group_Numbers": null,
-        "Future_RO_Groups": null,
-        "Flag": 1,
-        "Circuit_Number": null,
-        "Status": "ACTIVE",
-        "OutageType": "S",
-        "ProblemCode": "06",
-        "feed": "scheduled"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -118.11842176333882,
           33.867994659155677
         ]
       },
       "properties": {
-        "OBJECTID": 324,
+        "OBJECTID": 315,
         "CountyName": "LOS ANGELES",
         "CityName": "LAKEWOOD",
         "NoOfAffectedCust_Inci": 41,
@@ -5987,104 +6447,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -117.85058057229914,
-          34.082340596023229
-        ]
-      },
-      "properties": {
-        "OBJECTID": 325,
-        "CountyName": "LOS ANGELES",
-        "CityName": "SAN DIMAS",
-        "NoOfAffectedCust_Inci": 50,
-        "ZipcodeName": "91773",
-        "DistrictNo": "26",
-        "IncidentType": "PO",
-        "IncidentId": 137059943,
-        "SectorNo": "MIRA LOMA",
-        "JobStatus": "Z",
-        "OanNo": 800598822,
-        "OutageStartDateTime": 1798012800000,
-        "LastChngDateTime": "12/08/2026 09:30:51 AM",
-        "ERT": "Most up by 12/23/2026 04:00:00 PM",
-        "MemoCauseCd": 21,
-        "MemoCauseCdDesc": "Pole Upgrade",
-        "CrewStatusCd": 9,
-        "CrewStatusCdDesc": "We have completed this repair.",
-        "ResultCd": 1,
-        "ResultCdDesc": "Enhancing Reliability",
-        "ERTCd": 9,
-        "created_user": null,
-        "created_date": null,
-        "last_edited_user": null,
-        "last_edited_date": null,
-        "ERT_LOC": "Most up by 12/23/2026 04:00:00 PM",
-        "RO_Group_Numbers": null,
-        "Future_RO_Groups": null,
-        "Flag": 1,
-        "Circuit_Number": null,
-        "Status": "ACTIVE",
-        "OutageType": "S",
-        "ProblemCode": "20",
-        "feed": "scheduled"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -118.06770304768744,
-          34.090458582235634
-        ]
-      },
-      "properties": {
-        "OBJECTID": 329,
-        "CountyName": "LOS ANGELES",
-        "CityName": "TEMPLE CITY",
-        "NoOfAffectedCust_Inci": 1,
-        "ZipcodeName": "91780",
-        "DistrictNo": "27",
-        "IncidentType": "PO",
-        "IncidentId": 137100098,
-        "SectorNo": "MESA",
-        "JobStatus": "Z",
-        "OanNo": 800601290,
-        "OutageStartDateTime": 1798014600000,
-        "LastChngDateTime": "12/15/2026 04:46:08 PM",
-        "ERT": "12/23/2026 04:00:00 PM",
-        "MemoCauseCd": 7,
-        "MemoCauseCdDesc": "Upgrading Equipment",
-        "CrewStatusCd": 4,
-        "CrewStatusCdDesc": "Work is in progress.",
-        "ResultCd": 1,
-        "ResultCdDesc": "Enhancing Reliability",
-        "ERTCd": 6,
-        "created_user": null,
-        "created_date": null,
-        "last_edited_user": null,
-        "last_edited_date": null,
-        "ERT_LOC": "Most up by ",
-        "RO_Group_Numbers": null,
-        "Future_RO_Groups": null,
-        "Flag": 1,
-        "Circuit_Number": null,
-        "Status": "ACTIVE",
-        "OutageType": "S",
-        "ProblemCode": "06",
-        "feed": "scheduled"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -118.39077911948503,
           34.02656722157969
         ]
       },
       "properties": {
-        "OBJECTID": 333,
+        "OBJECTID": 321,
         "CountyName": "LOS ANGELES",
         "CityName": "CULVER CITY",
         "NoOfAffectedCust_Inci": 11,
@@ -6130,7 +6498,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 337,
+        "OBJECTID": 324,
         "CountyName": "LOS ANGELES",
         "CityName": "MALIBU",
         "NoOfAffectedCust_Inci": 1,
@@ -6171,27 +6539,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -118.17078252117614,
-          34.056983404012961
+          -118.4818582353501,
+          34.39821964867302
         ]
       },
       "properties": {
-        "OBJECTID": 338,
+        "OBJECTID": 326,
         "CountyName": "LOS ANGELES",
-        "CityName": "EAST LOS ANGELES",
-        "NoOfAffectedCust_Inci": 1,
-        "ZipcodeName": "90063",
-        "DistrictNo": "22",
+        "CityName": "SANTA CLARITA",
+        "NoOfAffectedCust_Inci": 190,
+        "ZipcodeName": "91321",
+        "DistrictNo": "59",
         "IncidentType": "PO",
-        "IncidentId": 137083391,
-        "SectorNo": "MESA",
+        "IncidentId": 137057820,
+        "SectorNo": "SAUGUS",
         "JobStatus": "Z",
-        "OanNo": 800600509,
-        "OutageStartDateTime": 1798012800000,
-        "LastChngDateTime": "12/23/2026 06:36:40 AM",
-        "ERT": "12/23/2026 03:00:00 PM",
-        "MemoCauseCd": 7,
-        "MemoCauseCdDesc": "Upgrading Equipment",
+        "OanNo": 800598644,
+        "OutageStartDateTime": 1799229600000,
+        "LastChngDateTime": "12/11/2026 09:10:08 AM",
+        "ERT": "01/06/2027 03:00:00 PM",
+        "MemoCauseCd": 23,
+        "MemoCauseCdDesc": "Cable Upgrade",
         "CrewStatusCd": 4,
         "CrewStatusCdDesc": "Work is in progress.",
         "ResultCd": 1,
@@ -6208,7 +6576,7 @@
         "Circuit_Number": null,
         "Status": "ACTIVE",
         "OutageType": "S",
-        "ProblemCode": "18",
+        "ProblemCode": "14",
         "feed": "scheduled"
       }
     },
@@ -6222,7 +6590,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 347,
+        "OBJECTID": 333,
         "CountyName": "VENTURA",
         "CityName": "Unincorporated Area",
         "NoOfAffectedCust_Inci": 27,
@@ -6268,7 +6636,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 348,
+        "OBJECTID": 334,
         "CountyName": "VENTURA",
         "CityName": "CAMARILLO",
         "NoOfAffectedCust_Inci": 15,
@@ -6309,58 +6677,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -119.26570720266204,
-          34.456436808837566
-        ]
-      },
-      "properties": {
-        "OBJECTID": 349,
-        "CountyName": "VENTURA",
-        "CityName": "MEINERS OAKS",
-        "NoOfAffectedCust_Inci": 5,
-        "ZipcodeName": "93023",
-        "DistrictNo": "39",
-        "IncidentType": "PO",
-        "IncidentId": 137082748,
-        "SectorNo": "SANTA CLARA",
-        "JobStatus": "Z",
-        "OanNo": 800600424,
-        "OutageStartDateTime": 1798012800000,
-        "LastChngDateTime": "12/23/2026 06:06:35 AM",
-        "ERT": "12/23/2026 10:00:00 AM",
-        "MemoCauseCd": 7,
-        "MemoCauseCdDesc": "Upgrading Equipment",
-        "CrewStatusCd": 4,
-        "CrewStatusCdDesc": "Work is in progress.",
-        "ResultCd": 1,
-        "ResultCdDesc": "Enhancing Reliability",
-        "ERTCd": 6,
-        "created_user": null,
-        "created_date": null,
-        "last_edited_user": null,
-        "last_edited_date": null,
-        "ERT_LOC": "Most up by ",
-        "RO_Group_Numbers": null,
-        "Future_RO_Groups": null,
-        "Flag": 1,
-        "Circuit_Number": null,
-        "Status": "ACTIVE",
-        "OutageType": "S",
-        "ProblemCode": "18",
-        "feed": "scheduled"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -117.97253793756605,
           34.530368310510696
         ]
       },
       "properties": {
-        "OBJECTID": 352,
+        "OBJECTID": 335,
         "CountyName": "LOS ANGELES",
         "CityName": "Unincorporated Area",
         "NoOfAffectedCust_Inci": 11,
@@ -6401,58 +6723,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -118.33279797751247,
-          34.487449434792985
-        ]
-      },
-      "properties": {
-        "OBJECTID": 353,
-        "CountyName": "LOS ANGELES",
-        "CityName": "Unincorporated Area",
-        "NoOfAffectedCust_Inci": 1,
-        "ZipcodeName": "91390",
-        "DistrictNo": "59",
-        "IncidentType": "PO",
-        "IncidentId": 136985496,
-        "SectorNo": "SAUGUS",
-        "JobStatus": "Z",
-        "OanNo": 800594193,
-        "OutageStartDateTime": 1798018200000,
-        "LastChngDateTime": "12/03/2026 07:47:11 AM",
-        "ERT": "12/23/2026 10:30:00 AM",
-        "MemoCauseCd": 7,
-        "MemoCauseCdDesc": "Upgrading Equipment",
-        "CrewStatusCd": 4,
-        "CrewStatusCdDesc": "Work is in progress.",
-        "ResultCd": 1,
-        "ResultCdDesc": "Enhancing Reliability",
-        "ERTCd": 6,
-        "created_user": null,
-        "created_date": null,
-        "last_edited_user": null,
-        "last_edited_date": null,
-        "ERT_LOC": "Most up by ",
-        "RO_Group_Numbers": null,
-        "Future_RO_Groups": null,
-        "Flag": 1,
-        "Circuit_Number": null,
-        "Status": "ACTIVE",
-        "OutageType": "S",
-        "ProblemCode": "14",
-        "feed": "scheduled"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -118.54752399565777,
           34.37575714404791
         ]
       },
       "properties": {
-        "OBJECTID": 358,
+        "OBJECTID": 343,
         "CountyName": "LOS ANGELES",
         "CityName": "SANTA CLARITA",
         "NoOfAffectedCust_Inci": 6,
@@ -6498,7 +6774,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 362,
+        "OBJECTID": 348,
         "CountyName": "LOS ANGELES",
         "CityName": "SOUTH PASADENA",
         "NoOfAffectedCust_Inci": 8,
@@ -6544,7 +6820,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 363,
+        "OBJECTID": 349,
         "CountyName": "VENTURA",
         "CityName": "Unincorporated Area",
         "NoOfAffectedCust_Inci": 2,
@@ -6585,58 +6861,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -119.23530307957562,
-          34.449161499910915
-        ]
-      },
-      "properties": {
-        "OBJECTID": 364,
-        "CountyName": "VENTURA",
-        "CityName": "OJAI",
-        "NoOfAffectedCust_Inci": 5,
-        "ZipcodeName": "93023",
-        "DistrictNo": "39",
-        "IncidentType": "PO",
-        "IncidentId": 137082830,
-        "SectorNo": "SANTA CLARA",
-        "JobStatus": "Z",
-        "OanNo": 800600365,
-        "OutageStartDateTime": 1798020000000,
-        "LastChngDateTime": "12/12/2026 06:55:49 AM",
-        "ERT": "12/23/2026 11:00:00 AM",
-        "MemoCauseCd": 7,
-        "MemoCauseCdDesc": "Upgrading Equipment",
-        "CrewStatusCd": 4,
-        "CrewStatusCdDesc": "Work is in progress.",
-        "ResultCd": 1,
-        "ResultCdDesc": "Enhancing Reliability",
-        "ERTCd": 6,
-        "created_user": null,
-        "created_date": null,
-        "last_edited_user": null,
-        "last_edited_date": null,
-        "ERT_LOC": "Most up by ",
-        "RO_Group_Numbers": null,
-        "Future_RO_Groups": null,
-        "Flag": 1,
-        "Circuit_Number": null,
-        "Status": "ACTIVE",
-        "OutageType": "S",
-        "ProblemCode": "18",
-        "feed": "scheduled"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -118.36261745006256,
           33.804095147207008
         ]
       },
       "properties": {
-        "OBJECTID": 365,
+        "OBJECTID": 350,
         "CountyName": "LOS ANGELES",
         "CityName": "PALOS VERDES ESTATES",
         "NoOfAffectedCust_Inci": 6,
@@ -6677,12 +6907,58 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -118.39545721580303,
+          34.378134264571884
+        ]
+      },
+      "properties": {
+        "OBJECTID": 351,
+        "CountyName": "LOS ANGELES",
+        "CityName": "Unincorporated Area",
+        "NoOfAffectedCust_Inci": 3,
+        "ZipcodeName": "91342",
+        "DistrictNo": "59",
+        "IncidentType": "PO",
+        "IncidentId": 137146467,
+        "SectorNo": "SAUGUS",
+        "JobStatus": "Z",
+        "OanNo": 800602981,
+        "OutageStartDateTime": 1799222400000,
+        "LastChngDateTime": "12/21/2026 12:02:41 PM",
+        "ERT": "01/06/2027 10:00:00 AM",
+        "MemoCauseCd": 21,
+        "MemoCauseCdDesc": "Pole Upgrade",
+        "CrewStatusCd": 4,
+        "CrewStatusCdDesc": "Work is in progress.",
+        "ResultCd": 1,
+        "ResultCdDesc": "Enhancing Reliability",
+        "ERTCd": 6,
+        "created_user": null,
+        "created_date": null,
+        "last_edited_user": null,
+        "last_edited_date": null,
+        "ERT_LOC": "Most up by ",
+        "RO_Group_Numbers": null,
+        "Future_RO_Groups": null,
+        "Flag": 1,
+        "Circuit_Number": null,
+        "Status": "ACTIVE",
+        "OutageType": "S",
+        "ProblemCode": "18",
+        "feed": "scheduled"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -119.19725896915234,
           34.249344158626968
         ]
       },
       "properties": {
-        "OBJECTID": 366,
+        "OBJECTID": 352,
         "CountyName": "VENTURA",
         "CityName": "SAN BUENAVENTURA (VENTURA)",
         "NoOfAffectedCust_Inci": 106,
@@ -6728,7 +7004,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 367,
+        "OBJECTID": 353,
         "CountyName": "LOS ANGELES",
         "CityName": "GLENDORA",
         "NoOfAffectedCust_Inci": 40,
@@ -6774,7 +7050,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 368,
+        "OBJECTID": 354,
         "CountyName": "LOS ANGELES",
         "CityName": "SANTA CLARITA",
         "NoOfAffectedCust_Inci": 6,
@@ -6820,7 +7096,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 369,
+        "OBJECTID": 355,
         "CountyName": "LOS ANGELES",
         "CityName": "Unincorporated Area",
         "NoOfAffectedCust_Inci": 5,
@@ -6866,7 +7142,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 370,
+        "OBJECTID": 356,
         "CountyName": "VENTURA",
         "CityName": "Unincorporated Area",
         "NoOfAffectedCust_Inci": 8,
@@ -6912,7 +7188,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 374,
+        "OBJECTID": 359,
         "CountyName": "LOS ANGELES",
         "CityName": "EL MONTE",
         "NoOfAffectedCust_Inci": 192,
@@ -6958,7 +7234,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 376,
+        "OBJECTID": 361,
         "CountyName": "LOS ANGELES",
         "CityName": "ROWLAND HEIGHTS",
         "NoOfAffectedCust_Inci": 97,
@@ -7004,7 +7280,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 377,
+        "OBJECTID": 362,
         "CountyName": "VENTURA",
         "CityName": "SAN BUENAVENTURA (VENTURA)",
         "NoOfAffectedCust_Inci": 10,
@@ -7050,7 +7326,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 379,
+        "OBJECTID": 365,
         "CountyName": "LOS ANGELES",
         "CityName": "LA VERNE",
         "NoOfAffectedCust_Inci": 13,
@@ -7096,7 +7372,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 382,
+        "OBJECTID": 368,
         "CountyName": "LOS ANGELES",
         "CityName": "BELL GARDENS",
         "NoOfAffectedCust_Inci": 53,
@@ -7142,7 +7418,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 383,
+        "OBJECTID": 369,
         "CountyName": "VENTURA",
         "CityName": "MOORPARK",
         "NoOfAffectedCust_Inci": 2,
@@ -7188,7 +7464,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 388,
+        "OBJECTID": 374,
         "CountyName": "VENTURA",
         "CityName": "SAN BUENAVENTURA (VENTURA)",
         "NoOfAffectedCust_Inci": 2,
@@ -7234,7 +7510,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 398,
+        "OBJECTID": 382,
         "CountyName": "LOS ANGELES",
         "CityName": "EAST LOS ANGELES",
         "NoOfAffectedCust_Inci": 43,
@@ -7280,7 +7556,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 399,
+        "OBJECTID": 383,
         "CountyName": "LOS ANGELES",
         "CityName": "REDONDO BEACH",
         "NoOfAffectedCust_Inci": 32,
@@ -7326,7 +7602,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 406,
+        "OBJECTID": 390,
         "CountyName": "LOS ANGELES",
         "CityName": "MANHATTAN BEACH",
         "NoOfAffectedCust_Inci": 1,
@@ -7372,7 +7648,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 408,
+        "OBJECTID": 392,
         "CountyName": "LOS ANGELES",
         "CityName": "COMMERCE",
         "NoOfAffectedCust_Inci": 11,
@@ -7418,7 +7694,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 410,
+        "OBJECTID": 396,
         "CountyName": "LOS ANGELES",
         "CityName": "GLENDORA",
         "NoOfAffectedCust_Inci": 58,
@@ -7464,7 +7740,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 412,
+        "OBJECTID": 400,
         "CountyName": "VENTURA",
         "CityName": "THOUSAND OAKS",
         "NoOfAffectedCust_Inci": 14,
@@ -7505,27 +7781,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -118.72084715193979,
-          34.032193265345022
+          -118.42029447009064,
+          34.387459025362759
         ]
       },
       "properties": {
-        "OBJECTID": 414,
+        "OBJECTID": 401,
         "CountyName": "LOS ANGELES",
-        "CityName": "MALIBU",
-        "NoOfAffectedCust_Inci": 139,
-        "ZipcodeName": "90265",
-        "DistrictNo": "35",
+        "CityName": "SANTA CLARITA",
+        "NoOfAffectedCust_Inci": 1,
+        "ZipcodeName": "91387",
+        "DistrictNo": "59",
         "IncidentType": "PO",
-        "IncidentId": 137093978,
-        "SectorNo": "MOORPARK",
+        "IncidentId": 137156591,
+        "SectorNo": "SAUGUS",
         "JobStatus": "Z",
-        "OanNo": 800601120,
-        "OutageStartDateTime": 1798012800000,
-        "LastChngDateTime": "12/14/2026 05:31:36 PM",
-        "ERT": "12/23/2026 04:00:00 PM",
-        "MemoCauseCd": 7,
-        "MemoCauseCdDesc": "Upgrading Equipment",
+        "OanNo": 800603523,
+        "OutageStartDateTime": 1799236800000,
+        "LastChngDateTime": "12/23/2026 10:20:55 AM",
+        "ERT": "01/06/2027 01:00:00 PM",
+        "MemoCauseCd": 21,
+        "MemoCauseCdDesc": "Pole Upgrade",
         "CrewStatusCd": 4,
         "CrewStatusCdDesc": "Work is in progress.",
         "ResultCd": 1,
@@ -7556,7 +7832,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 415,
+        "OBJECTID": 402,
         "CountyName": "LOS ANGELES",
         "CityName": "LONG BEACH",
         "NoOfAffectedCust_Inci": 8,
@@ -7597,12 +7873,58 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -117.85624069700427,
+          34.148713721311601
+        ]
+      },
+      "properties": {
+        "OBJECTID": 405,
+        "CountyName": "LOS ANGELES",
+        "CityName": "GLENDORA",
+        "NoOfAffectedCust_Inci": 31,
+        "ZipcodeName": "91741",
+        "DistrictNo": "26",
+        "IncidentType": "PO",
+        "IncidentId": 137153485,
+        "SectorNo": "MIRA LOMA",
+        "JobStatus": "Z",
+        "OanNo": 800603199,
+        "OutageStartDateTime": 1799222400000,
+        "LastChngDateTime": "12/22/2026 02:51:13 PM",
+        "ERT": "01/06/2027 04:00:00 PM",
+        "MemoCauseCd": 7,
+        "MemoCauseCdDesc": "Upgrading Equipment",
+        "CrewStatusCd": 4,
+        "CrewStatusCdDesc": "Work is in progress.",
+        "ResultCd": 1,
+        "ResultCdDesc": "Enhancing Reliability",
+        "ERTCd": 6,
+        "created_user": null,
+        "created_date": null,
+        "last_edited_user": null,
+        "last_edited_date": null,
+        "ERT_LOC": "Most up by ",
+        "RO_Group_Numbers": null,
+        "Future_RO_Groups": null,
+        "Flag": 1,
+        "Circuit_Number": null,
+        "Status": "ACTIVE",
+        "OutageType": "S",
+        "ProblemCode": "18",
+        "feed": "scheduled"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -117.93528087889244,
           34.055482319440607
         ]
       },
       "properties": {
-        "OBJECTID": 423,
+        "OBJECTID": 410,
         "CountyName": "LOS ANGELES",
         "CityName": "WEST COVINA",
         "NoOfAffectedCust_Inci": 5,
@@ -7648,7 +7970,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 424,
+        "OBJECTID": 411,
         "CountyName": "LOS ANGELES",
         "CityName": "REDONDO BEACH",
         "NoOfAffectedCust_Inci": 6,
@@ -7694,7 +8016,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 426,
+        "OBJECTID": 413,
         "CountyName": "LOS ANGELES",
         "CityName": "HUNTINGTON PARK",
         "NoOfAffectedCust_Inci": 94,
@@ -7740,7 +8062,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 428,
+        "OBJECTID": 415,
         "CountyName": "LOS ANGELES",
         "CityName": "MALIBU",
         "NoOfAffectedCust_Inci": 24,
@@ -7786,7 +8108,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 430,
+        "OBJECTID": 418,
         "CountyName": "LOS ANGELES",
         "CityName": "LONG BEACH",
         "NoOfAffectedCust_Inci": 23,
@@ -7832,7 +8154,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 432,
+        "OBJECTID": 419,
         "CountyName": "LOS ANGELES",
         "CityName": "LONG BEACH",
         "NoOfAffectedCust_Inci": 1,
@@ -7878,7 +8200,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 436,
+        "OBJECTID": 423,
         "CountyName": "LOS ANGELES",
         "CityName": "CULVER CITY",
         "NoOfAffectedCust_Inci": 196,
@@ -7924,7 +8246,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 437,
+        "OBJECTID": 424,
         "CountyName": "LOS ANGELES",
         "CityName": "AGOURA HILLS",
         "NoOfAffectedCust_Inci": 6,
@@ -7965,27 +8287,27 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -118.1697377733142,
-          34.058002479599338
+          -117.84171946097919,
+          34.06968070018047
         ]
       },
       "properties": {
-        "OBJECTID": 439,
+        "OBJECTID": 427,
         "CountyName": "LOS ANGELES",
-        "CityName": "EAST LOS ANGELES",
-        "NoOfAffectedCust_Inci": 32,
-        "ZipcodeName": "90063",
-        "DistrictNo": "22",
+        "CityName": "Unincorporated Area",
+        "NoOfAffectedCust_Inci": 19,
+        "ZipcodeName": "91724",
+        "DistrictNo": "26",
         "IncidentType": "PO",
-        "IncidentId": 137083409,
-        "SectorNo": "MESA",
+        "IncidentId": 137145911,
+        "SectorNo": "MIRA LOMA",
         "JobStatus": "Z",
-        "OanNo": 800600510,
-        "OutageStartDateTime": 1798012800000,
-        "LastChngDateTime": "12/12/2026 10:05:48 AM",
-        "ERT": "12/23/2026 03:00:00 PM",
-        "MemoCauseCd": 7,
-        "MemoCauseCdDesc": "Upgrading Equipment",
+        "OanNo": 800602775,
+        "OutageStartDateTime": 1799236800000,
+        "LastChngDateTime": "12/21/2026 09:50:02 AM",
+        "ERT": "01/06/2027 05:00:00 PM",
+        "MemoCauseCd": 21,
+        "MemoCauseCdDesc": "Pole Upgrade",
         "CrewStatusCd": 4,
         "CrewStatusCdDesc": "Work is in progress.",
         "ResultCd": 1,
@@ -8002,7 +8324,7 @@
         "Circuit_Number": null,
         "Status": "ACTIVE",
         "OutageType": "S",
-        "ProblemCode": "18",
+        "ProblemCode": "06",
         "feed": "scheduled"
       }
     },
@@ -8016,7 +8338,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 441,
+        "OBJECTID": 428,
         "CountyName": "LOS ANGELES",
         "CityName": "SANTA CLARITA",
         "NoOfAffectedCust_Inci": 48,
@@ -8057,58 +8379,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -118.07338679179632,
-          34.110455048843463
-        ]
-      },
-      "properties": {
-        "OBJECTID": 444,
-        "CountyName": "LOS ANGELES",
-        "CityName": "TEMPLE CITY",
-        "NoOfAffectedCust_Inci": 26,
-        "ZipcodeName": "91780",
-        "DistrictNo": "27",
-        "IncidentType": "PO",
-        "IncidentId": 137083223,
-        "SectorNo": "MESA",
-        "JobStatus": "Z",
-        "OanNo": 800600505,
-        "OutageStartDateTime": 1798012800000,
-        "LastChngDateTime": "12/12/2026 09:13:59 AM",
-        "ERT": "12/23/2026 03:00:00 PM",
-        "MemoCauseCd": 7,
-        "MemoCauseCdDesc": "Upgrading Equipment",
-        "CrewStatusCd": 4,
-        "CrewStatusCdDesc": "Work is in progress.",
-        "ResultCd": 1,
-        "ResultCdDesc": "Enhancing Reliability",
-        "ERTCd": 6,
-        "created_user": null,
-        "created_date": null,
-        "last_edited_user": null,
-        "last_edited_date": null,
-        "ERT_LOC": "Most up by ",
-        "RO_Group_Numbers": null,
-        "Future_RO_Groups": null,
-        "Flag": 1,
-        "Circuit_Number": null,
-        "Status": "ACTIVE",
-        "OutageType": "S",
-        "ProblemCode": "18",
-        "feed": "scheduled"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -117.76627766421787,
           34.117573558501647
         ]
       },
       "properties": {
-        "OBJECTID": 447,
+        "OBJECTID": 433,
         "CountyName": "LOS ANGELES",
         "CityName": "LA VERNE",
         "NoOfAffectedCust_Inci": 236,
@@ -8154,7 +8430,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 448,
+        "OBJECTID": 434,
         "CountyName": "VENTURA",
         "CityName": "SAN BUENAVENTURA (VENTURA)",
         "NoOfAffectedCust_Inci": 17,
@@ -8200,7 +8476,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 449,
+        "OBJECTID": 435,
         "CountyName": "LOS ANGELES",
         "CityName": "LONG BEACH",
         "NoOfAffectedCust_Inci": 380,
@@ -8246,7 +8522,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 451,
+        "OBJECTID": 438,
         "CountyName": "LOS ANGELES",
         "CityName": "Unincorporated Area",
         "NoOfAffectedCust_Inci": 21,
@@ -8292,7 +8568,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 452,
+        "OBJECTID": 439,
         "CountyName": "LOS ANGELES",
         "CityName": "PICO RIVERA",
         "NoOfAffectedCust_Inci": 5,
@@ -8338,7 +8614,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 457,
+        "OBJECTID": 444,
         "CountyName": "LOS ANGELES",
         "CityName": "LA HABRA HEIGHTS",
         "NoOfAffectedCust_Inci": 0,
@@ -8350,7 +8626,7 @@
         "JobStatus": "Z",
         "OanNo": 800601285,
         "OutageStartDateTime": 1798030800000,
-        "LastChngDateTime": "12/15/2026 01:40:38 PM",
+        "LastChngDateTime": "12/23/2026 12:17:02 PM",
         "ERT": "12/23/2026 03:00:00 PM",
         "MemoCauseCd": 7,
         "MemoCauseCdDesc": "Upgrading Equipment",
@@ -8384,7 +8660,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 460,
+        "OBJECTID": 447,
         "CountyName": "LOS ANGELES",
         "CityName": "LONG BEACH",
         "NoOfAffectedCust_Inci": 101,
@@ -8430,7 +8706,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 461,
+        "OBJECTID": 448,
         "CountyName": "LOS ANGELES",
         "CityName": "SANTA CLARITA",
         "NoOfAffectedCust_Inci": 11,
@@ -8476,7 +8752,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 469,
+        "OBJECTID": 457,
         "CountyName": "LOS ANGELES",
         "CityName": "Unincorporated Area",
         "NoOfAffectedCust_Inci": 3,
@@ -8522,7 +8798,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 470,
+        "OBJECTID": 458,
         "CountyName": "LOS ANGELES",
         "CityName": "Unincorporated Area",
         "NoOfAffectedCust_Inci": 1,
@@ -8563,58 +8839,12 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -118.24869135132074,
-          34.240775458303069
-        ]
-      },
-      "properties": {
-        "OBJECTID": 471,
-        "CountyName": "LOS ANGELES",
-        "CityName": "GLENDALE",
-        "NoOfAffectedCust_Inci": 7,
-        "ZipcodeName": "91214",
-        "DistrictNo": null,
-        "IncidentType": "PO",
-        "IncidentId": 137100133,
-        "SectorNo": null,
-        "JobStatus": "Z",
-        "OanNo": 800601275,
-        "OutageStartDateTime": 1798018200000,
-        "LastChngDateTime": "12/15/2026 04:54:53 PM",
-        "ERT": "12/23/2026 03:00:00 PM",
-        "MemoCauseCd": 7,
-        "MemoCauseCdDesc": "Upgrading Equipment",
-        "CrewStatusCd": 4,
-        "CrewStatusCdDesc": "Work is in progress.",
-        "ResultCd": 1,
-        "ResultCdDesc": "Enhancing Reliability",
-        "ERTCd": 6,
-        "created_user": null,
-        "created_date": null,
-        "last_edited_user": null,
-        "last_edited_date": null,
-        "ERT_LOC": "Most up by ",
-        "RO_Group_Numbers": null,
-        "Future_RO_Groups": null,
-        "Flag": 1,
-        "Circuit_Number": null,
-        "Status": "ACTIVE",
-        "OutageType": "S",
-        "ProblemCode": "06",
-        "feed": "scheduled"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -118.44726074507635,
           33.354358015389302
         ]
       },
       "properties": {
-        "OBJECTID": 472,
+        "OBJECTID": 459,
         "CountyName": "LOS ANGELES",
         "CityName": "Unincorporated Area",
         "NoOfAffectedCust_Inci": 5,
