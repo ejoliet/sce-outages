@@ -1,6 +1,6 @@
 {
   "type": "FeatureCollection",
-  "scraped_at": "2026-12-27T19:35:36Z",
+  "scraped_at": "2026-12-27T23:40:11Z",
   "features": [
     {
       "type": "Feature",
@@ -12,7 +12,7 @@
         ]
       },
       "properties": {
-        "OBJECTID": 5,
+        "OBJECTID": 3,
         "CountyName": "LOS ANGELES",
         "CityName": "TORRANCE",
         "NoOfAffectedCust_Inci": 9,
@@ -45,52 +45,6 @@
         "Status": "ACTIVE",
         "OutageType": null,
         "ProblemCode": "06",
-        "feed": "active"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -118.21537579199176,
-          34.634640249837126
-        ]
-      },
-      "properties": {
-        "OBJECTID": 7,
-        "CountyName": "LOS ANGELES",
-        "CityName": "QUARTZ HILL",
-        "NoOfAffectedCust_Inci": 6,
-        "ZipcodeName": "93536",
-        "DistrictNo": "36",
-        "IncidentType": "Not Available",
-        "IncidentId": 137171768,
-        "SectorNo": "VINCENT",
-        "JobStatus": "A",
-        "OanNo": 800603894,
-        "OutageStartDateTime": 1798347574000,
-        "LastChngDateTime": "12/27/2026 09:04:31 AM",
-        "ERT": "Most up by 12/27/2026 12:30:00 PM",
-        "MemoCauseCd": 16,
-        "MemoCauseCdDesc": "Equipment Problems",
-        "CrewStatusCd": 11,
-        "CrewStatusCdDesc": "We have identified the problem and are working to restore your service.",
-        "ResultCd": 0,
-        "ResultCdDesc": "Not Available",
-        "ERTCd": 5,
-        "created_user": null,
-        "created_date": null,
-        "last_edited_user": null,
-        "last_edited_date": null,
-        "ERT_LOC": "Most up by 12/27/2026 12:30:00 PM",
-        "RO_Group_Numbers": null,
-        "Future_RO_Groups": null,
-        "Flag": 1,
-        "Circuit_Number": null,
-        "Status": "ACTIVE",
-        "OutageType": null,
-        "ProblemCode": "01",
         "feed": "active"
       }
     },
